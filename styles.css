@@ -1774,12 +1774,16 @@
     transition: transform var(--t-fast) var(--ease-spring), border-color var(--t-fast) ease, box-shadow var(--t-fast) ease;
   }
 
-  .cert-card[data-category="sans"] {
-    border-top-color: var(--accent-primary);
+  .cert-card[data-category="ai"] {
+    border-top-color: var(--viridian-chip-text);
   }
 
-  .cert-card[data-category="ai"] {
-    border-top-color: var(--accent-viridian);
+  .cert-card[data-category="sans"] {
+    border-top-color: var(--accent-secondary);
+  }
+
+  .cert-card[data-category="security"] {
+    border-top-color: var(--navy-chip-text);
   }
 
   .cert-card:hover {
@@ -1807,30 +1811,47 @@
     font-size: 0.68rem;
     padding: 0.18rem 0.52rem;
     border-radius: var(--radius-sm);
+    border: 1px solid transparent;
     background-color: var(--bg-surface-subtle);
     color: var(--text-muted);
     white-space: nowrap;
   }
 
-  .cert-card[data-category="sans"] .cert-card__issuer {
-    background-color: var(--accent-navy-bg);
-    color: var(--accent-navy-text);
+  .cert-card[data-category="ai"] .cert-card__issuer {
+    background-color: var(--viridian-chip-bg);
+    color: var(--viridian-chip-text);
+    border-color: var(--viridian-chip-border);
   }
 
-  .cert-card[data-category="ai"] .cert-card__issuer {
-    background-color: var(--accent-soft-bg);
-    color: var(--accent-soft-text);
+  .cert-card[data-category="sans"] .cert-card__issuer {
+    background-color: var(--accent-gold);
+    color: var(--text-on-gold);
+    border-color: var(--accent-gold-border);
+  }
+
+  .cert-card[data-category="security"] .cert-card__issuer {
+    background-color: var(--navy-chip-bg);
+    color: var(--navy-chip-text);
+    border-color: var(--navy-chip-border);
   }
 
   .cert-card__title {
     font-family: var(--font-sans);
     font-size: 0.94rem;
     font-weight: 600;
-    color: var(--accent-primary);
+    color: var(--navy-chip-text);
   }
 
   .cert-card[data-category="ai"] .cert-card__title {
-    color: var(--accent-viridian);
+    color: var(--viridian-chip-text);
+  }
+
+  .cert-card[data-category="sans"] .cert-card__title {
+    color: var(--accent-secondary);
+  }
+
+  .cert-card[data-category="security"] .cert-card__title {
+    color: var(--navy-chip-text);
   }
 
   .cert-card__note {
