@@ -460,13 +460,35 @@
       if (idx === -1) return;
       lastTrigger = trigger || document.activeElement;
       populateModal(idx);
-      if (!dialog.open) dialog.showModal();
-      btnCloseTop.focus();
+      if (typeof dialog.showModal === 'function') {
+        if (!dialog.open) dialog.showModal();
+      } else {
+        dialog.setAttribute('open', '');
+        dialog.classList.add('is-fallback-open');
+      }
+      if (btnCloseTop && typeof btnCloseTop.focus === 'function') {
+        btnCloseTop.focus();
+      }
     }
 
     function closeModal() {
-      if (dialog.open) dialog.close();
+      if (typeof dialog.close === 'function' && dialog.open) {
+        dialog.close();
+      } else if (dialog.hasAttribute('open')) {
+        dialog.removeAttribute('open');
+        dialog.classList.remove('is-fallback-open');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+        lastTrigger = null;
+      }
     }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && dialog.classList.contains('is-fallback-open')) {
+        closeModal();
+      }
+    });
 
     document.addEventListener('click', (event) => {
       const btn = event.target.closest('[data-open-case]');
@@ -819,38 +841,70 @@
 
     document.documentElement.classList.add('js-reveal-ready');
 
+    const viewportLimit = (window.innerHeight || 800) + 100;
+    const pending = [];
+
+    nodes.forEach((node) => {
+      const rect = node.getBoundingClientRect();
+      if (rect.top <= viewportLimit) {
+        node.classList.add('is-visible');
+      } else {
+        pending.push(node);
+      }
+    });
+
+    if (!pending.length) return;
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting || entry.boundingClientRect.top <= (window.innerHeight || 800) + 100) {
             entry.target.classList.add('is-visible');
             observer.unobserve(entry.target);
           }
         });
       },
-      { rootMargin: '0px 0px -40px 0px', threshold: 0.04 }
+      { rootMargin: '0px 0px 100px 0px', threshold: 0 }
     );
 
-    nodes.forEach((node) => observer.observe(node));
+    pending.forEach((node) => observer.observe(node));
+
+    // Failsafe: never leave any stacked mobile section stuck at opacity: 0
+    window.setTimeout(() => {
+      pending.forEach((node) => node.classList.add('is-visible'));
+      observer.disconnect();
+    }, 800);
   }
 
   // ---------------------------------------------------------------------------
-  // Bootstrap
+  // Bootstrap (isolated so a single module error never blocks rendering)
   // ---------------------------------------------------------------------------
   function init() {
-    initThemeToggle();
-    initMobileNav();
-    initPointerPolish();
-    initImpactStats();
-    initCaseStudies();
-    initFrameworks();
-    initCertificationsAndVolunteering();
-    initExperienceAndEducation();
-    initCoreAreas();
-    initTooling();
-    initCopyButtons();
-    initPrintButtons();
-    initScrollReveals();
+    const tasks = [
+      initThemeToggle,
+      initMobileNav,
+      initPointerPolish,
+      initImpactStats,
+      initCaseStudies,
+      initFrameworks,
+      initCertificationsAndVolunteering,
+      initExperienceAndEducation,
+      initCoreAreas,
+      initTooling,
+      initCopyButtons,
+      initPrintButtons,
+      initScrollReveals
+    ];
+
+    tasks.forEach((fn) => {
+      try {
+        fn();
+      } catch (err) {
+        if (window.console && typeof window.console.error === 'function') {
+          window.console.error('Portfolio init error in ' + fn.name + ':', err);
+        }
+      }
+    });
   }
 
   if (document.readyState === 'loading') {
