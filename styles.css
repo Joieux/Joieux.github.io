@@ -83,10 +83,12 @@
     --accent-viridian: #155142;
     --accent-viridian-hover: #0E3B30;
     --accent-secondary: #9A4E1C;
-    --accent-gold: var(--accent-secondary);
-    --accent-gold-hover: #7E3D13;
-    --accent-gold-border: #7E3D13;
-    --text-on-gold: #FFFFFF;
+    --accent-gold: rgba(154, 78, 28, 0.06);
+    --accent-gold-hover: rgba(154, 78, 28, 0.12);
+    --accent-gold-border: rgba(154, 78, 28, 0.45);
+    --accent-gold-border-hover: #9A4E1C;
+    --text-on-gold: var(--accent-secondary);
+    --text-on-gold-hover: #7E3D13;
 
     --accent-navy-bg: #E3EEF7;
     --accent-navy-text: #0E3A5D;
@@ -161,10 +163,12 @@
       --accent-viridian: #42C6B0;
       --accent-viridian-hover: #64D9C5;
       --accent-secondary: #E5A270;
-      --accent-gold: var(--accent-secondary);
-      --accent-gold-hover: #EEB68C;
-      --accent-gold-border: #EEB68C;
-      --text-on-gold: #0D1418;
+      --accent-gold: rgba(229, 162, 112, 0.08);
+      --accent-gold-hover: rgba(229, 162, 112, 0.16);
+      --accent-gold-border: rgba(229, 162, 112, 0.48);
+      --accent-gold-border-hover: #E5A270;
+      --text-on-gold: var(--accent-secondary);
+      --text-on-gold-hover: #F2C49F;
 
       --accent-navy-bg: rgba(107, 181, 232, 0.16);
       --accent-navy-text: #95CCF2;
@@ -208,10 +212,12 @@
     --accent-viridian: #42C6B0;
     --accent-viridian-hover: #64D9C5;
     --accent-secondary: #E5A270;
-    --accent-gold: var(--accent-secondary);
-    --accent-gold-hover: #EEB68C;
-    --accent-gold-border: #EEB68C;
-    --text-on-gold: #0D1418;
+    --accent-gold: rgba(229, 162, 112, 0.08);
+    --accent-gold-hover: rgba(229, 162, 112, 0.16);
+    --accent-gold-border: rgba(229, 162, 112, 0.48);
+    --accent-gold-border-hover: #E5A270;
+    --text-on-gold: var(--accent-secondary);
+    --text-on-gold-hover: #F2C49F;
 
     --accent-navy-bg: rgba(107, 181, 232, 0.16);
     --accent-navy-text: #95CCF2;
@@ -685,15 +691,15 @@
   .btn--gold {
     background-color: var(--accent-gold);
     color: var(--text-on-gold);
-    border-color: var(--accent-gold-border);
+    border: 1.5px solid var(--accent-gold-border);
   }
 
   .btn--gold:hover {
     background-color: var(--accent-gold-hover);
-    color: var(--text-on-gold);
-    border-color: var(--accent-gold-border);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(154, 78, 28, 0.28);
+    color: var(--text-on-gold-hover);
+    border-color: var(--accent-gold-border-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(154, 78, 28, 0.14);
   }
 
   .btn--secondary {
