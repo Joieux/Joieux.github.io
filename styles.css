@@ -965,7 +965,7 @@
   .portrait-stage {
     position: relative;
     perspective: 1000px;
-    align-self: center;
+    align-self: end;
   }
 
   .portrait-card {
