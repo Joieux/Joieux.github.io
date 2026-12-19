@@ -58,7 +58,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=20261219" />
+  <link rel="stylesheet" href="./styles.css?v=20261219b" />
 
   <!-- Structured Data (Schema.org Person) -->
   <script type="application/ld+json">
@@ -214,43 +214,11 @@
                 Contact Joyce <span class="arrow-ext" aria-hidden="true">&rarr;</span>
               </a>
             </div>
-
-            <div class="hero__highlights hero-reveal hero-reveal--4" aria-label="Practitioner snapshot">
-              <div class="hero__highlight-item">
-                <span class="hero__highlight-label">SANS / GIAC &amp; AI Credentials</span>
-                <ul class="hero__meta-tokens">
-                  <li>GIAC GSEC</li>
-                  <li>GIAC GCLD</li>
-                  <li>AIGP (In Progress)</li>
-                  <li>TAISE</li>
-                </ul>
-              </div>
-              <div class="hero__highlight-item">
-                <span class="hero__highlight-label">Primary Frameworks</span>
-                <ul class="hero__meta-tokens">
-                  <li>NIST AI RMF</li>
-                  <li>ISO/IEC 42001</li>
-                  <li>EU AI Act</li>
-                  <li>AIUC-1</li>
-                </ul>
-              </div>
-              <div class="hero__highlight-item">
-                <span class="hero__highlight-label">Original Portfolio</span>
-                <span class="hero__highlight-val">4 Original Governance &amp; AI Systems</span>
-              </div>
-              <div class="hero__highlight-item">
-                <span class="hero__highlight-label">Cyber Community</span>
-                <ul class="hero__meta-tokens">
-                  <li>DEF CON Goon</li>
-                  <li>Black Hat Speaker Liaison</li>
-                </ul>
-              </div>
-            </div>
           </div>
 
           <!-- Top-Aligned Stylized Portrait Card -->
           <div class="portrait-stage hero-reveal hero-reveal--5">
-            <aside id="portrait-card" class="portrait-card" aria-label="Joyce Anita Johnson portrait and verified certifications">
+            <aside id="portrait-card" class="portrait-card" aria-label="Joyce Anita Johnson portrait and direct contact">
               <div class="portrait-frame">
                 <img
                   class="portrait-frame__img"
@@ -262,17 +230,9 @@
                 />
               </div>
 
-              <div class="portrait-chips" aria-label="Featured certifications">
-                <a class="cred-chip cred-chip--sans" href="#credentials">GIAC GSEC</a>
-                <a class="cred-chip cred-chip--sans" href="#credentials">GIAC GCLD</a>
-                <a class="cred-chip" href="#credentials">AIGP (In Progress)</a>
-                <a class="cred-chip" href="#credentials">TAISE</a>
-                <a class="cred-chip cred-chip--neutral" href="#credentials">Security+</a>
-                <a class="cred-chip cred-chip--neutral" href="#credentials">ISC2</a>
-              </div>
-
               <div class="portrait-footer">
-                <span class="portrait-footer__label">Direct Contact</span>
+                <span class="portrait-footer__caption">AI Governance, Risk &amp; Compliance Practitioner</span>
+                <span class="portrait-footer__label">Washington DC–Baltimore Area</span>
                 <a
                   class="portrait-footer__email"
                   href="mailto:joyce@joyceanitajohnson.com?subject=Direct%20Inquiry%20%E2%80%94%20Joyce%20Anita%20Johnson"
@@ -454,26 +414,73 @@
             Twelve AI governance, AI security, cloud, and healthcare standards operationalized across
             production control crosswalks, risk assessments, and audit-ready evidence programs.
           </p>
-
-          <div class="filter-bar" role="group" aria-label="Filter frameworks by domain" data-filter-group="frameworks">
-            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All Standards (12)</button>
-            <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">AI Governance &amp; AI Security</button>
-            <button type="button" class="filter-pill" data-filter="grc" aria-pressed="false">Security, Cloud &amp; Clinical GRC</button>
-          </div>
         </div>
 
-        <p id="frameworks-count" class="filter-count" aria-live="polite">
-          Showing 12 core frameworks applied across live platforms and assessments
-        </p>
-
-        <div id="frameworks-grid" class="frameworks-grid" data-reveal>
-          <article class="framework-tile" data-category="ai">
-            <div class="framework-tile__top">
-              <span class="framework-tile__name">NIST AI RMF 1.0</span>
-              <span class="framework-tile__cat">AI Gov</span>
+        <div id="frameworks-grid" class="frameworks-groups" data-reveal>
+          <article class="framework-group-card framework-group-card--ai">
+            <div class="framework-group-card__head">
+              <h3 class="framework-group-card__title">AI Governance &amp; AI Security</h3>
+              <span class="framework-group-card__badge">6 Standards</span>
             </div>
-            <p class="framework-tile__scope">GOVERN, MAP, MEASURE &amp; MANAGE risk lifecycle controls.</p>
-            <p class="framework-tile__applied">GRaiC · Meridian Assessment</p>
+            <ul class="framework-list">
+              <li class="framework-row">
+                <span class="framework-row__name">NIST AI RMF 1.0</span>
+                <span class="framework-row__scope">GOVERN, MAP, MEASURE &amp; MANAGE AI risk lifecycle controls and measurement criteria</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">ISO/IEC 42001</span>
+                <span class="framework-row__scope">AI Management System (AIMS) clauses, risk treatment &amp; Annex A third-party AI controls</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">EU AI Act</span>
+                <span class="framework-row__scope">Annex III High-Risk classification, FRIA, CE Marking conformity, logging &amp; explanations</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">AIUC-1</span>
+                <span class="framework-row__scope">Enterprise AI security, safety, reliability &amp; governance assurance control framework</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">MITRE ATLAS</span>
+                <span class="framework-row__scope">Adversarial threat modeling, attack tactics &amp; mitigations for AI and ML systems</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">OWASP LLM &amp; Agentic</span>
+                <span class="framework-row__scope">OWASP LLM Top 10, Agentic Top 10, AIVSS &amp; CSA AICM vulnerability controls for AI apps</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="framework-group-card framework-group-card--grc">
+            <div class="framework-group-card__head">
+              <h3 class="framework-group-card__title">Security, Cloud &amp; Regulatory GRC</h3>
+              <span class="framework-group-card__badge framework-group-card__badge--grc">6 Standards</span>
+            </div>
+            <ul class="framework-list">
+              <li class="framework-row">
+                <span class="framework-row__name">HIPAA Security Rule</span>
+                <span class="framework-row__scope">45 CFR §164.302–318 administrative, physical &amp; technical safeguards for regulated clinical data</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">NIST SP 800-53 Rev 5</span>
+                <span class="framework-row__scope">Moderate baseline security &amp; privacy control families and objective test procedures</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">SOC 2 Type II</span>
+                <span class="framework-row__scope">Trust Services Criteria, operating effectiveness &amp; continuous evidence collection</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">HITRUST CSF v11</span>
+                <span class="framework-row__scope">Harmonized healthcare security, privacy &amp; risk management assurance baseline</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">FedRAMP / GovCloud</span>
+                <span class="framework-row__scope">Federal cloud control rigor, model release gates, drift monitoring &amp; audit narratives</span>
+              </li>
+              <li class="framework-row">
+                <span class="framework-row__name">ISO/IEC 27001</span>
+                <span class="framework-row__scope">Information Security Management System (ISMS) governance &amp; cross-mapped controls</span>
+              </li>
+            </ul>
           </article>
         </div>
       </div>
@@ -664,12 +671,12 @@
             </div>
 
             <h3 class="subsection-heading">8 Core Areas of Focus</h3>
-            <div id="core-areas-grid" class="core-areas-grid">
-              <article class="core-area-card">
-                <h4 class="core-area-card__title">AI Governance</h4>
-                <p class="core-area-card__focus">Policies, decision ownership, lifecycle documentation &amp; executive review evidence.</p>
-              </article>
-            </div>
+            <ul id="core-areas-grid" class="core-areas-list">
+              <li class="core-area-item">
+                <span class="core-area-item__title">AI Governance</span>
+                <span class="core-area-item__focus">Policies, decision ownership, lifecycle documentation &amp; executive review evidence.</span>
+              </li>
+            </ul>
           </div>
 
           <aside class="capabilities-panel" aria-label="Operating Principles and AI Governance Tooling" data-reveal>
@@ -911,7 +918,7 @@
   <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <!-- Data & Application Scripts (Relative paths for custom-domain readiness) -->
-  <script src="./data.js?v=20261219" defer></script>
-  <script src="./app.js?v=20261219" defer></script>
+  <script src="./data.js?v=20261219b" defer></script>
+  <script src="./app.js?v=20261219b" defer></script>
 </body>
 </html>

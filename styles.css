@@ -794,7 +794,7 @@
     display: grid;
     grid-template-columns: minmax(0, 7.2fr) minmax(0, 4.8fr);
     gap: clamp(2rem, 4vw, 3.5rem);
-    align-items: start;
+    align-items: center;
   }
 
   .hero__content {
@@ -970,13 +970,20 @@
   }
 
   .portrait-footer {
-    margin-top: 0.8rem;
-    padding-top: 0.7rem;
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
     border-top: 1px solid var(--border-subtle);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.14rem;
+    gap: 0.2rem;
+  }
+
+  .portrait-footer__caption {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.35;
   }
 
   .portrait-footer__label {
@@ -992,6 +999,7 @@
     font-size: 0.79rem;
     color: var(--accent-primary);
     word-break: break-word;
+    margin-top: 0.15rem;
   }
 
   .portrait-footer__email:hover {
@@ -1440,75 +1448,116 @@
     gap: 0.75rem;
   }
 
-  /* Frameworks Matrix */
-  .frameworks-grid {
+  /* Frameworks Matrix — 2 Grouped Scannable Cards */
+  .frameworks-groups {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 0.95rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
   }
 
-  .framework-tile {
+  @media (max-width: 860px) {
+    .frameworks-groups {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .framework-group-card {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--accent-viridian);
     border-radius: var(--radius-md);
-    padding: 1.05rem 1.15rem;
+    padding: 1.35rem 1.45rem;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.42rem;
-    transition: border-color var(--t-fast) ease, box-shadow var(--t-fast) ease, transform var(--t-fast) var(--ease-out);
-  }
-
-  .framework-tile:hover {
-    border-color: var(--border-strong);
+    gap: 0.95rem;
     box-shadow: var(--shadow-card);
-    transform: translateY(-2px);
   }
 
-  .framework-tile__top {
-    width: 100%;
+  .framework-group-card--grc {
+    border-top-color: var(--accent-primary);
+  }
+
+  .framework-group-card__head {
     display: flex;
-    flex-direction: column-reverse;
-    align-items: flex-start;
-    gap: 0.45rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
   }
 
-  .framework-tile__name {
-    font-family: var(--font-mono);
-    font-size: 0.86rem;
+  .framework-group-card__title {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
     font-weight: 500;
     color: var(--text-primary);
+    line-height: 1.25;
   }
 
-  .framework-tile__cat {
+  .framework-group-card__badge {
     font-family: var(--font-mono);
-    font-size: 0.67rem;
+    font-size: 0.68rem;
+    font-weight: 500;
     letter-spacing: 0.05em;
     text-transform: uppercase;
-    padding: 0.16rem 0.45rem;
+    padding: 0.2rem 0.55rem;
     border-radius: var(--radius-sm);
     background-color: var(--accent-soft-bg);
     color: var(--accent-soft-text);
     white-space: nowrap;
   }
 
-  .framework-tile__cat--grc {
+  .framework-group-card__badge--grc {
     background-color: var(--accent-navy-bg);
     color: var(--accent-navy-text);
   }
 
-  .framework-tile__scope {
+  .framework-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .framework-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.16rem;
+    padding: 0.62rem 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .framework-row:first-child {
+    padding-top: 0.15rem;
+  }
+
+  .framework-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .framework-row__name {
+    font-family: var(--font-mono);
     font-size: 0.84rem;
-    line-height: 1.48;
+    font-weight: 500;
+    color: var(--text-primary);
+  }
+
+  .framework-row__scope {
+    font-size: 0.83rem;
+    line-height: 1.44;
     color: var(--text-secondary);
   }
 
-  .framework-tile__applied {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    color: var(--text-muted);
-    margin-top: auto;
-    padding-top: 0.3rem;
+  @media (max-width: 480px) {
+    .framework-group-card {
+      padding: 1.15rem 1.1rem;
+    }
+
+    .framework-row {
+      padding: 0.55rem 0;
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -1889,45 +1938,52 @@
     line-height: 1.7;
   }
 
-  .core-areas-grid {
+  .core-areas-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.85rem;
+    column-gap: 1.35rem;
+    row-gap: 0;
+    border-top: 1px solid var(--border-subtle);
   }
 
   @media (max-width: 600px) {
-    .core-areas-grid {
+    .core-areas-list {
       grid-template-columns: 1fr;
     }
   }
 
-  .core-area-card {
-    background-color: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-md);
-    padding: 0.95rem 1.05rem;
+  .core-area-item {
+    position: relative;
+    padding: 0.7rem 0 0.7rem 1rem;
+    border-bottom: 1px solid var(--border-subtle);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.25rem;
-    transition: border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-out);
+    gap: 0.18rem;
   }
 
-  .core-area-card:hover {
-    border-color: var(--accent-viridian);
-    transform: translateY(-2px);
+  .core-area-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.1rem;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--accent-viridian);
   }
 
-  .core-area-card__title {
+  .core-area-item__title {
     font-family: var(--font-sans);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 600;
     color: var(--text-primary);
+    line-height: 1.3;
   }
 
-  .core-area-card__focus {
-    font-size: 0.82rem;
-    line-height: 1.48;
+  .core-area-item__focus {
+    font-size: 0.81rem;
+    line-height: 1.44;
     color: var(--text-secondary);
   }
 
@@ -2567,8 +2623,8 @@
     .timeline-item,
     .edu-panel,
     .contact-shell,
-    .framework-tile,
-    .core-area-card,
+    .framework-group-card,
+    .core-area-item,
     .tooling-card {
       box-shadow: none !important;
       break-inside: avoid;

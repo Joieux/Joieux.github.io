@@ -514,64 +514,57 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 6. Frameworks Matrix (Hydration + Flush-Left Filter)
+  // 6. Frameworks Matrix (2 Grouped Scannable Cards)
   // ---------------------------------------------------------------------------
   function initFrameworks() {
     const grid = document.getElementById('frameworks-grid');
-    const countEl = document.getElementById('frameworks-count');
-    const filterGroup = document.querySelector('[data-filter-group="frameworks"]');
     if (!grid) return;
 
     const items = Array.isArray(DATA.frameworks) && DATA.frameworks.length > 0
       ? DATA.frameworks
       : null;
+    if (!items) return;
 
-    function renderFrameworks(category) {
-      if (!items) return;
-      const filtered = category === 'all'
-        ? items
-        : items.filter((fw) => fw.category === category);
-
-      grid.textContent = '';
-      filtered.forEach((fw) => {
-        const card = el('article', 'framework-tile');
-        card.dataset.category = fw.category || 'ai';
-
-        const top = el('div', 'framework-tile__top');
-        top.appendChild(el('span', 'framework-tile__name', fw.name));
-        const catClass = fw.category === 'grc'
-          ? 'framework-tile__cat framework-tile__cat--grc'
-          : 'framework-tile__cat';
-        top.appendChild(el('span', catClass, fw.categoryLabel || (fw.category === 'grc' ? 'GRC' : 'AI Gov')));
-        card.appendChild(top);
-
-        if (fw.scope) card.appendChild(el('p', 'framework-tile__scope', fw.scope));
-        if (fw.appliedIn) card.appendChild(el('p', 'framework-tile__applied', fw.appliedIn));
-        grid.appendChild(card);
-      });
-
-      if (countEl) {
-        const label = category === 'all'
-          ? 'core frameworks applied across live platforms and assessments'
-          : category === 'ai'
-            ? 'AI governance & AI security standards'
-            : 'security, cloud & clinical GRC frameworks';
-        countEl.textContent = 'Showing ' + filtered.length + ' ' + label;
+    const groups = [
+      {
+        key: 'ai',
+        title: 'AI Governance & AI Security',
+        cardClass: 'framework-group-card framework-group-card--ai',
+        badgeClass: 'framework-group-card__badge',
+        entries: items.filter((fw) => fw.category !== 'grc')
+      },
+      {
+        key: 'grc',
+        title: 'Security, Cloud & Regulatory GRC',
+        cardClass: 'framework-group-card framework-group-card--grc',
+        badgeClass: 'framework-group-card__badge framework-group-card__badge--grc',
+        entries: items.filter((fw) => fw.category === 'grc')
       }
-    }
+    ];
 
-    if (filterGroup) {
-      const pills = Array.from(filterGroup.querySelectorAll('.filter-pill'));
-      pills.forEach((pill) => {
-        pill.addEventListener('click', () => {
-          const filter = pill.dataset.filter || 'all';
-          pills.forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
-          renderFrameworks(filter);
-        });
+    grid.textContent = '';
+    groups.forEach((group) => {
+      if (!group.entries.length) return;
+      const card = el('article', group.cardClass);
+
+      const head = el('div', 'framework-group-card__head');
+      head.appendChild(el('h3', 'framework-group-card__title', group.title));
+      head.appendChild(
+        el('span', group.badgeClass, group.entries.length + ' Standards')
+      );
+      card.appendChild(head);
+
+      const list = el('ul', 'framework-list');
+      group.entries.forEach((fw) => {
+        const row = el('li', 'framework-row');
+        row.appendChild(el('span', 'framework-row__name', fw.name));
+        if (fw.scope) row.appendChild(el('span', 'framework-row__scope', fw.scope));
+        list.appendChild(row);
       });
-    }
 
-    if (items) renderFrameworks('all');
+      card.appendChild(list);
+      grid.appendChild(card);
+    });
   }
 
   // ---------------------------------------------------------------------------
@@ -742,15 +735,15 @@
   // 9. 8 Core Areas of Focus & AI Governance Tooling Hydration
   // ---------------------------------------------------------------------------
   function initCoreAreas() {
-    const grid = document.getElementById('core-areas-grid');
-    if (!grid || !Array.isArray(DATA.coreAreas) || DATA.coreAreas.length === 0) return;
+    const list = document.getElementById('core-areas-grid');
+    if (!list || !Array.isArray(DATA.coreAreas) || DATA.coreAreas.length === 0) return;
 
-    grid.textContent = '';
+    list.textContent = '';
     DATA.coreAreas.forEach((item) => {
-      const card = el('article', 'core-area-card');
-      card.appendChild(el('h4', 'core-area-card__title', item.area));
-      card.appendChild(el('p', 'core-area-card__focus', item.focus));
-      grid.appendChild(card);
+      const li = el('li', 'core-area-item');
+      li.appendChild(el('span', 'core-area-item__title', item.area));
+      li.appendChild(el('span', 'core-area-item__focus', item.focus));
+      list.appendChild(li);
     });
   }
 
