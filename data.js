@@ -9,11 +9,11 @@ window.PORTFOLIO_DATA = {
       id: "graic",
       index: "01",
       title: "GRaiC — AI Governance Workbench",
-      subtitle: "Full-Stack Multi-Framework Control Crosswalk & Assessment Platform",
+      subtitle: "Multi-Framework Control Crosswalk & AI Governance Assessment Platform",
       status: "Live Demo on Walkthrough",
-      role: "Creator, Full-Stack Architect & AI Governance Practitioner",
+      role: "Creator & AI Governance Architect",
       summary:
-        "Full-stack control-crosswalk and AI-governance assessment platform spanning 12 governance frameworks alongside a 1,617-entry MIT AI Risk Repository corpus, paired with a citation-grounded governance chat assistant.",
+        "Multi-framework control-crosswalk and AI-governance assessment platform spanning 12 governance frameworks alongside a 1,617-entry MIT AI Risk Repository corpus, paired with a citation-grounded governance assistant.",
       metrics: [
         { label: "Frameworks Spanned", value: "12" },
         { label: "MIT AI Risk Corpus", value: "1,617 Entries" },
@@ -42,18 +42,18 @@ window.PORTFOLIO_DATA = {
         problem:
           "AI governance teams and GRC practitioners spend weeks manually reconciling overlapping requirements across rapidly evolving standards—such as the EU AI Act, NIST AI RMF, ISO/IEC 42001, OWASP, and MITRE ATLAS—while assembling audit-ready assessment packets for leadership review.",
         approach: [
-          "Architected an npm workspaces monorepo separating a React + Vite web client, Express + TypeScript API, background worker, PostgreSQL/PGlite database package, Qdrant vector database, and Redis queue.",
-          "Engineered hybrid exact and semantic search with pluggable embedding providers (OpenAI, Cohere Bedrock, and Ollama) so governance guidance remains anchored to primary control text and the 1,617-entry MIT AI Risk Repository.",
-          "Implemented workspace-scoped RBAC and session isolation alongside configurable UI themes to support multi-team enterprise governance workflows."
+          "Designed a modular governance workbench uniting framework browsing, cross-framework control analysis, assessment tracking, and audit-ready export workflows in one operating environment.",
+          "Combined exact control lookup with semantic retrieval so governance guidance remains anchored directly to primary framework clauses and the 1,617-entry MIT AI Risk Repository.",
+          "Implemented workspace-scoped role-based access control (RBAC) and session isolation to keep governance reviews, risk registers, and assessment evidence cleanly separated across teams."
         ],
         controlsAndDeliverables: [
-          "Focused framework browser organizing 12 AI governance and security frameworks by control domain for structured navigation.",
-          "Crosswalk Matrix mapping control-by-control relationships between any two frameworks—combining official/curated mappings with AI-suggested semantic matches—plus one-to-all framework scanning.",
+          "Focused framework browser organizing 12 AI governance and security frameworks by control domain for structured review.",
+          "Crosswalk Matrix comparing control relationships across frameworks—combining curated mappings with semantic alignment—plus one-to-all framework scanning.",
           "End-to-end assessment lifecycle module tracking risks, findings, and report snapshots with one-click exports to Markdown, DOCX, and CSV.",
-          "Retrieval-grounded GRaiC Chat streaming plain-English governance answers over SSE with explicit citations to underlying controls and MIT AI Risk Repository entries."
+          "Citation-grounded GRaiC Chat delivering plain-English governance guidance with explicit citations to underlying controls and MIT AI Risk Repository entries."
         ],
         outcome:
-          "Built as a full-stack web workbench, converting multi-framework control harmonization and AI governance reporting from manual spreadsheet reconciliation into an interactive, citation-backed platform."
+          "Converts multi-framework control harmonization and AI governance reporting from manual spreadsheet reconciliation into an interactive, citation-backed governance workbench."
       }
     },
     {
@@ -145,16 +145,16 @@ window.PORTFOLIO_DATA = {
     {
       id: "control-compass",
       index: "04",
-      title: "Control Compass — Citation-Grounded AI GRC API",
+      title: "Control Compass — Citation-Grounded AI GRC Engine",
       subtitle: "Zero-Hallucination Requirement Mapping & Evidence-Pack Automation",
-      status: "Engineering Case Study",
-      role: "Creator & AI GRC Systems Engineer",
+      status: "Governance Case Study",
+      role: "Creator & AI Governance Practitioner",
       summary:
-        "Evidence-grounded AI GRC automation API built with FastAPI, SQLite, and Qdrant that maps regulatory requirements to controls and generates freshness-checked evidence packs with strict zero-hallucination citation enforcement.",
+        "Evidence-grounded AI GRC automation workflow that maps regulatory requirements to internal controls and compiles freshness-checked evidence packs under strict zero-hallucination citation enforcement.",
       metrics: [
         { label: "Grounding Rule", value: "Zero-Hallucination" },
-        { label: "Backend Stack", value: "FastAPI + SQLite" },
-        { label: "Semantic Store", value: "Qdrant + Local NLP" },
+        { label: "Audit Record", value: "Canonical Control Store" },
+        { label: "Retrieval Scope", value: "Controls & Policies" },
         { label: "Gap Enforcement", value: "Insufficient Support" }
       ],
       frameworks: [
@@ -165,23 +165,23 @@ window.PORTFOLIO_DATA = {
       ],
       liveUrl: null,
       liveLabel: null,
-      repoVisibility: "Private repository · Technical walkthrough available on request",
+      repoVisibility: "Private repository · Governance walkthrough available on request",
       sections: {
         problem:
-          "Generic AI tools applied to compliance routinely hallucinate control coverage or fabricate policy references—making them unusable for real audits. GRC engineering teams need automation that speeds up requirement mapping and evidence verification without ever inventing compliance claims.",
+          "Generic AI tools applied to compliance routinely hallucinate control coverage or fabricate policy references—making them unusable for real audits. GRC teams need automation that speeds up requirement mapping and evidence verification without ever inventing compliance claims.",
         approach: [
-          "Engineered a hybrid architecture using SQLite as the canonical system of record (controls, evidence artifacts, mappings, exceptions, and run logs) paired with Qdrant for filtered semantic retrieval (object_type = control | policy).",
-          "Integrated local sentence-transformers embeddings and Docker Compose packaging so sensitive governance policies and evidence metadata stay self-contained.",
-          "Enforced a strict grounding guardrail in API responses: the engine refuses to assert control coverage without exact citations to retrieved policy or control text chunks, returning 'insufficient support' and exact collection recommendations whenever gaps exist."
+          "Separated canonical GRC records (controls, evidence artifacts, mappings, exceptions, and review logs) from semantic policy retrieval so every automated recommendation stays traceable to authoritative records.",
+          "Applied strict object-type filtering across internal controls and policy documents while keeping sensitive governance corpora self-contained.",
+          "Enforced a hard zero-hallucination guardrail: the engine refuses to assert control coverage without exact citations to retrieved policy or control text, returning 'insufficient support' alongside specific evidence-collection steps whenever gaps exist."
         ],
         controlsAndDeliverables: [
-          "Filtered semantic search endpoint (/search) querying indexed controls and policies with strict object-type metadata filters.",
-          "Requirement-to-control draft mapping endpoint (/mapping/draft) producing citation-backed control alignments rather than unverified summaries.",
-          "Automated evidence-pack endpoint (/controls/{id}/evidence-pack) generating freshness-checked evidence inventories and explicit gap reports.",
-          "Canonical SQLite audit store tracking control mappings, exceptions, evidence freshness metadata, and execution run logs."
+          "Scoped policy and control search surfacing exact clause language across internal governance documentation.",
+          "Requirement-to-control draft mapping producing citation-backed alignments rather than unverified summaries.",
+          "Automated evidence-pack generation checking artifact freshness and flagging missing documentation before audits.",
+          "Structured audit log tracking control mappings, approved exceptions, freshness status, and review history."
         ],
         outcome:
-          "Shows how retrieval-grounded AI engineering removes manual GRC toil while preserving audit-grade rigor—guaranteeing that every compliance claim cites verifiable control text and every gap surfaces cleanly for remediation."
+          "Demonstrates how citation-grounded AI governance automation eliminates manual GRC toil while preserving audit-grade rigor—guaranteeing that every compliance claim cites verifiable control text and every gap surfaces cleanly for remediation."
       }
     }
   ],
