@@ -196,7 +196,6 @@
         numEl.dataset.suffix = stat.suffix || '';
         item.appendChild(numEl);
         item.appendChild(el('span', 'impact-stat__label', stat.label));
-        if (stat.detail) item.appendChild(el('span', 'impact-stat__detail', stat.detail));
         bar.appendChild(item);
       });
     }
@@ -823,6 +822,24 @@
     const triggers = document.querySelectorAll('#print-overview-btn, [data-print-trigger]');
     triggers.forEach((btn) => {
       btn.addEventListener('click', () => window.print());
+    });
+
+    let printOpenedDrawers = [];
+    window.addEventListener('beforeprint', () => {
+      printOpenedDrawers = [];
+      document.querySelectorAll('details.section-drawer').forEach((drawer) => {
+        if (!drawer.open) {
+          drawer.open = true;
+          printOpenedDrawers.push(drawer);
+        }
+      });
+    });
+
+    window.addEventListener('afterprint', () => {
+      printOpenedDrawers.forEach((drawer) => {
+        drawer.open = false;
+      });
+      printOpenedDrawers = [];
     });
   }
 
