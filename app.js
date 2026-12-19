@@ -706,7 +706,9 @@
       eduList.textContent = '';
       edu.forEach((e) => {
         const li = el('li', 'edu-item');
-        li.appendChild(el('span', 'edu-item__period', e.period));
+        if (e.period && String(e.period).trim()) {
+          li.appendChild(el('span', 'edu-item__period', e.period));
+        }
         li.appendChild(el('span', 'edu-item__school', e.school));
         li.appendChild(el('span', 'edu-item__cred', e.credential));
         eduList.appendChild(li);

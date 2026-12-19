@@ -468,12 +468,12 @@ window.PORTFOLIO_DATA = {
     {
       school: "University of Maryland Global Campus",
       credential: "B.S., Cybersecurity Management and Policy",
-      period: "2016 – 2020"
+      period: ""
     },
     {
       school: "SANS Technology Institute",
       credential: "Maryland Workforce Academy",
-      period: "2024"
+      period: ""
     }
   ],
 
