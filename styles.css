@@ -89,6 +89,12 @@
     --accent-gold-border-hover: #9A4E1C;
     --text-on-gold: var(--accent-secondary);
     --text-on-gold-hover: #7E3D13;
+    --viridian-chip-bg: rgba(21, 81, 66, 0.06);
+    --viridian-chip-bg-hover: rgba(21, 81, 66, 0.12);
+    --viridian-chip-border: rgba(21, 81, 66, 0.45);
+    --viridian-chip-border-hover: #155142;
+    --viridian-chip-text: var(--accent-viridian);
+    --viridian-chip-text-hover: #0E3B30;
 
     --accent-navy-bg: #E3EEF7;
     --accent-navy-text: #0E3A5D;
@@ -169,6 +175,12 @@
       --accent-gold-border-hover: #E5A270;
       --text-on-gold: var(--accent-secondary);
       --text-on-gold-hover: #F2C49F;
+      --viridian-chip-bg: rgba(66, 198, 176, 0.08);
+      --viridian-chip-bg-hover: rgba(66, 198, 176, 0.16);
+      --viridian-chip-border: rgba(66, 198, 176, 0.48);
+      --viridian-chip-border-hover: #53CDB3;
+      --viridian-chip-text: #53CDB3;
+      --viridian-chip-text-hover: #76DEC8;
 
       --accent-navy-bg: rgba(107, 181, 232, 0.16);
       --accent-navy-text: #95CCF2;
@@ -218,6 +230,12 @@
     --accent-gold-border-hover: #E5A270;
     --text-on-gold: var(--accent-secondary);
     --text-on-gold-hover: #F2C49F;
+    --viridian-chip-bg: rgba(66, 198, 176, 0.08);
+    --viridian-chip-bg-hover: rgba(66, 198, 176, 0.16);
+    --viridian-chip-border: rgba(66, 198, 176, 0.48);
+    --viridian-chip-border-hover: #53CDB3;
+    --viridian-chip-text: #53CDB3;
+    --viridian-chip-text-hover: #76DEC8;
 
     --accent-navy-bg: rgba(107, 181, 232, 0.16);
     --accent-navy-text: #95CCF2;
@@ -1017,6 +1035,21 @@
     line-height: 1.25;
     text-align: center;
     white-space: nowrap;
+  }
+
+  .portrait-chip--viridian {
+    background-color: var(--viridian-chip-bg);
+    color: var(--viridian-chip-text);
+    border: 1.5px solid var(--viridian-chip-border);
+    font-weight: 600;
+  }
+
+  .portrait-chip--viridian:hover {
+    background-color: var(--viridian-chip-bg-hover);
+    color: var(--viridian-chip-text-hover);
+    border-color: var(--viridian-chip-border-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(21, 81, 66, 0.14);
   }
 
   .portrait-chip--gold {
