@@ -3,326 +3,921 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joyce Johnson | AI Governance Portfolio</title>
+  <title>Joyce Anita Johnson — AI Governance, Risk &amp; Compliance Practitioner</title>
+  <meta
+    name="description"
+    content="I help teams running AI agents prove they're governed. Joyce Anita Johnson — AI Governance, Risk &amp; Compliance Practitioner (GIAC GSEC, GIAC GCLD, IAPP AIGP In Progress, TAISE, CompTIA Security+, ISC2). Explore 4 original AI &amp; Governance case studies including the live GRaiC Workbench."
+  />
+  <meta name="author" content="Joyce Anita Johnson" />
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0D1418" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="canonical" href="https://joieux.github.io/" />
 
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: #e5e7eb;
-      line-height: 1.6;
-    }
+  <!-- Open Graph & Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joyce Anita Johnson" />
+  <meta property="og:title" content="Joyce Anita Johnson — AI Governance, Risk &amp; Compliance Practitioner" />
+  <meta
+    property="og:description"
+    content="I help teams running AI agents prove they're governed. GIAC GSEC · GIAC GCLD · IAPP AIGP (In Progress) · TAISE · Security+ · Explore GRaiC Workbench, Meridian AI assessment, Cloud AI GRC Playbook &amp; Control Compass."
+  />
+  <meta property="og:url" content="https://joieux.github.io/" />
+  <meta property="og:image" content="https://joieux.github.io/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Joyce Anita Johnson — AI Governance, Risk and Compliance Practitioner." />
 
-    header {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 28px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+  <!-- Social Preview Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Joyce Anita Johnson — AI Governance, Risk &amp; Compliance Practitioner" />
+  <meta
+    name="twitter:description"
+    content="I help teams running AI agents prove they're governed. GIAC GSEC · GIAC GCLD · IAPP AIGP (In Progress) · TAISE · 2026 AI GRC Summit Lead (1,083+ registrations)."
+  />
+  <meta name="twitter:image" content="https://joieux.github.io/assets/og-card.png" />
 
-    .logo {
-      font-weight: bold;
-      color: #ffffff;
-      font-size: 18px;
-    }
-
-    nav a {
-      color: #cbd5e1;
-      text-decoration: none;
-      margin-left: 18px;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #38bdf8;
-    }
-
-    .hero {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 80px 24px 60px;
-    }
-
-    .hero h1 {
-      font-size: 52px;
-      line-height: 1.1;
-      margin: 0 0 20px;
-      color: #ffffff;
-    }
-
-    .hero p {
-      max-width: 720px;
-      font-size: 20px;
-      color: #cbd5e1;
-      margin-bottom: 32px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 12px 18px;
-      border-radius: 10px;
-      background: #38bdf8;
-      color: #020617;
-      text-decoration: none;
-      font-weight: bold;
-      margin-right: 12px;
-    }
-
-    .button.secondary {
-      background: transparent;
-      color: #e5e7eb;
-      border: 1px solid #334155;
-    }
-
-    section {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 40px 24px;
-    }
-
-    h2 {
-      font-size: 30px;
-      margin-bottom: 10px;
-      color: #ffffff;
-    }
-
-    .section-intro {
-      max-width: 720px;
-      color: #cbd5e1;
-      margin-bottom: 28px;
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
-    }
-
-    .project-card {
-      background: #111827;
-      border: 1px solid #1f2937;
-      border-radius: 20px;
-      padding: 24px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: #38bdf8;
-    }
-
-    .project-card h3 {
-      color: #ffffff;
-      margin-top: 0;
-      margin-bottom: 12px;
-      font-size: 22px;
-    }
-
-    .project-card p {
-      color: #cbd5e1;
-      margin-bottom: 18px;
-    }
-
-    .tags {
-      margin-bottom: 20px;
-    }
-
-    .tag {
-      display: inline-block;
-      font-size: 12px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: #1e293b;
-      color: #bae6fd;
-      margin-right: 6px;
-      margin-bottom: 6px;
-    }
-
-    .project-card a {
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-
-    .focus-card {
-      background: #020617;
-      border: 1px solid #1f2937;
-      border-radius: 16px;
-      padding: 20px;
-    }
-
-    .focus-card h3 {
-      margin-top: 0;
-      color: #ffffff;
-    }
-
-    .focus-card p {
-      color: #cbd5e1;
-    }
-
-    footer {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 40px 24px 70px;
-      color: #94a3b8;
-      border-top: 1px solid #1f2937;
-    }
-
-    footer a {
-      color: #38bdf8;
-      text-decoration: none;
-    }
-
-    @media (max-width: 700px) {
-      header {
-        display: block;
+  <!-- Zero-FOUC Theme Initialization -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        /* localStorage unavailable — rely on prefers-color-scheme */
       }
+    })();
+  </script>
 
-      nav {
-        margin-top: 12px;
-      }
+  <!-- Editorial Typography: Newsreader + Plus Jakarta Sans + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 
-      nav a {
-        margin-left: 0;
-        margin-right: 14px;
-      }
-
-      .hero h1 {
-        font-size: 38px;
-      }
-
-      .hero p {
-        font-size: 18px;
-      }
+  <!-- Structured Data (Schema.org Person) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Joyce Anita Johnson",
+      "alternateName": "Joieux",
+      "url": "https://joieux.github.io/",
+      "image": "https://joieux.github.io/assets/joyce-headshot.jpg",
+      "email": "mailto:joyce@joyceanitajohnson.com",
+      "jobTitle": "AI Governance, Risk & Compliance Practitioner",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Washington DC-Baltimore Area",
+        "addressCountry": "US"
+      },
+      "description": "I help teams running AI agents prove they're governed. AI Governance, Risk & Compliance practitioner specializing in NIST AI RMF, ISO/IEC 42001, EU AI Act, and AIUC-1.",
+      "sameAs": [
+        "https://www.linkedin.com/in/joyce-a-johnson",
+        "https://github.com/Joieux"
+      ],
+      "hasCredential": [
+        "GIAC GSEC — GIAC Security Essentials Certification (SANS / GIAC)",
+        "GIAC GCLD — GIAC Cloud Security Essentials (SANS / GIAC)",
+        "IAPP AIGP — AI Governance Professional (In Progress)",
+        "TAISE — Trusted AI Safety Expert (CSA)",
+        "CompTIA Security+",
+        "ISC2"
+      ],
+      "knowsAbout": [
+        "AI & Agentic Governance",
+        "AI Risk Management",
+        "NIST AI RMF",
+        "ISO/IEC 42001",
+        "EU AI Act",
+        "AIUC-1",
+        "OWASP LLM & Agentic Top 10",
+        "MITRE ATLAS",
+        "CSA AICM",
+        "HIPAA Security Rule",
+        "NIST SP 800-53",
+        "SOC 2 Type II",
+        "HITRUST CSF",
+        "FedRAMP"
+      ]
     }
-  </style>
+  </script>
 </head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<body>
-  <header>
-    <div class="logo">Joyce Johnson</div>
-    <nav>
-      <a href="#projects">Projects</a>
-      <a href="#focus">Focus Areas</a>
-      <a href="#contact">Contact</a>
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Joyce Anita Johnson — Home">
+        <img
+          class="brand__mark"
+          src="./assets/favicon.svg"
+          alt="JJ monogram"
+          width="34"
+          height="34"
+        />
+        <span class="brand__text">
+          <span class="brand__name">Joyce Anita Johnson</span>
+          <span class="brand__sub">AI Governance, Risk &amp; Compliance</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a class="primary-nav__link" href="#work">Case Studies</a>
+        <a class="primary-nav__link" href="#frameworks">Frameworks</a>
+        <a class="primary-nav__link" href="#credentials">Credentials</a>
+        <a class="primary-nav__link" href="#experience">Experience</a>
+        <a class="primary-nav__link" href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch light or dark theme"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+
+        <a class="btn btn--primary btn--sm header-cta" href="#contact">Contact</a>
+
+        <button
+          type="button"
+          id="mobile-nav-toggle"
+          class="icon-btn mobile-nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="mobile-nav__list">
+        <a class="mobile-nav__link" href="#work">Governance &amp; AI Case Studies</a>
+        <a class="mobile-nav__link" href="#frameworks">Frameworks Matrix</a>
+        <a class="mobile-nav__link" href="#credentials">Certifications &amp; Community</a>
+        <a class="mobile-nav__link" href="#experience">Experience &amp; Education</a>
+        <a class="mobile-nav__link" href="#about">About &amp; Practice Focus</a>
+        <a class="mobile-nav__link" href="#contact">Direct Contact</a>
+      </div>
+      <div class="mobile-nav__actions">
+        <a class="btn btn--primary btn--sm" href="#work">Explore Case Studies</a>
+        <a class="btn btn--secondary btn--sm" href="#contact">Email Joyce</a>
+      </div>
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>AI Governance, Cybersecurity, and Responsible Technology Portfolio</h1>
-      <p>
-        I build practical projects that connect AI governance, risk management,
-        cybersecurity, and data driven decision making.
-      </p>
-      <a class="button" href="#projects">View Projects</a>
-      <a class="button secondary" href="#contact">Contact</a>
-    </section>
+  <main id="main-content">
+    <!-- Section 1: Hero, Top-Aligned Portrait Card & Animated Impact Bar -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow hero-reveal hero-reveal--1">
+              AI Governance, Risk &amp; Compliance Practitioner · Washington DC–Baltimore Area
+            </p>
 
-    <section id="projects">
-      <h2>Featured Projects</h2>
-      <p class="section-intro">
-        These projects highlight my work across AI systems, governance workflows,
-        risk analysis, cybersecurity, and applied data platforms.
-      </p>
+            <h1 id="hero-heading" class="hero__title hero-reveal hero-reveal--2">
+              I help teams running <em>AI agents</em> prove they&rsquo;re governed.
+            </h1>
 
-      <div class="project-grid">
-        <div class="project-card">
-          <h3>Project AETHER</h3>
-          <p>
-            A technical portfolio project focused on AI systems, security thinking,
-            and applied experimentation with emerging technology workflows.
-          </p>
-          <div class="tags">
-            <span class="tag">AI Systems</span>
-            <span class="tag">Security</span>
-            <span class="tag">Research</span>
+            <p class="hero__lead hero-reveal hero-reveal--3">
+              AI &amp; Agentic Governance, Cybersecurity, and GRC Practitioner translating NIST AI RMF,
+              ISO/IEC 42001, EU AI Act, and AIUC-1 into living controls, citation-grounded evidence,
+              and shipping governance software — backed by 2026 AI GRC Summit leadership (1,083+
+              registrations) and nearly a decade of federal clinical compliance rigor.
+            </p>
+
+            <div class="hero__actions hero-reveal hero-reveal--4">
+              <a class="btn btn--primary" href="#work">Explore Case Studies</a>
+              <a class="btn btn--secondary" href="#credentials">Credentials &amp; Experience</a>
+              <a class="btn btn--link" href="#contact">
+                Contact Joyce <span class="arrow-ext" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+
+            <div class="hero__highlights hero-reveal hero-reveal--4" aria-label="Practitioner snapshot">
+              <div class="hero__highlight-item">
+                <span class="hero__highlight-label">SANS / GIAC &amp; AI Credentials</span>
+                <span class="hero__highlight-val">GIAC GSEC · GIAC GCLD · AIGP (In Progress) · TAISE</span>
+              </div>
+              <div class="hero__highlight-item">
+                <span class="hero__highlight-label">Primary Frameworks</span>
+                <span class="hero__highlight-val">NIST AI RMF · ISO/IEC 42001 · EU AI Act · AIUC-1</span>
+              </div>
+              <div class="hero__highlight-item">
+                <span class="hero__highlight-label">Original Portfolio</span>
+                <span class="hero__highlight-val">4 Original Governance &amp; AI Systems</span>
+              </div>
+              <div class="hero__highlight-item">
+                <span class="hero__highlight-label">Cyber Community</span>
+                <span class="hero__highlight-val">DEF CON Goon · Black Hat Speaker Liaison</span>
+              </div>
+            </div>
           </div>
-          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
+
+          <!-- Top-Aligned Stylized Portrait Card -->
+          <div class="portrait-stage hero-reveal hero-reveal--5">
+            <aside id="portrait-card" class="portrait-card" aria-label="Joyce Anita Johnson portrait and verified certifications">
+              <div class="portrait-frame">
+                <img
+                  class="portrait-frame__img"
+                  src="./assets/joyce-headshot.jpg"
+                  alt="Portrait of Joyce Anita Johnson, AI Governance, Risk and Compliance Practitioner"
+                  width="683"
+                  height="955"
+                  fetchpriority="high"
+                />
+              </div>
+
+              <div class="portrait-chips" aria-label="Featured certifications">
+                <a class="cred-chip cred-chip--sans" href="#credentials">GIAC GSEC</a>
+                <a class="cred-chip cred-chip--sans" href="#credentials">GIAC GCLD</a>
+                <a class="cred-chip" href="#credentials">AIGP (In Progress)</a>
+                <a class="cred-chip" href="#credentials">TAISE</a>
+                <a class="cred-chip cred-chip--neutral" href="#credentials">Security+</a>
+                <a class="cred-chip cred-chip--neutral" href="#credentials">ISC2</a>
+              </div>
+
+              <div class="portrait-footer">
+                <span class="portrait-footer__label">Direct Contact</span>
+                <a
+                  class="portrait-footer__email"
+                  href="mailto:joyce@joyceanitajohnson.com?subject=Direct%20Inquiry%20%E2%80%94%20Joyce%20Anita%20Johnson"
+                >
+                  joyce@joyceanitajohnson.com
+                </a>
+              </div>
+            </aside>
+          </div>
         </div>
 
-        <div class="project-card">
-          <h3>AI Governance Workbench</h3>
-          <p>
-            A governance focused project designed to organize AI risk, controls,
-            policy requirements, and responsible AI documentation in one place.
-          </p>
-          <div class="tags">
-            <span class="tag">AI Governance</span>
-            <span class="tag">Risk</span>
-            <span class="tag">Compliance</span>
+        <!-- Animated Executive Impact Bar -->
+        <div id="impact-bar" class="impact-bar hero-reveal hero-reveal--4" aria-label="Verified career and governance impact metrics">
+          <div class="impact-stat">
+            <span class="impact-stat__num" data-count-target="1083" data-prefix="" data-suffix="+">1,083+</span>
+            <span class="impact-stat__label">AI GRC Summit Registrations</span>
+            <span class="impact-stat__detail">Led 2026 AI GRC Summit with 500+ attendees</span>
           </div>
-          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
-        </div>
-
-        <div class="project-card">
-          <h3>GRC Clinical Data Platform</h3>
-          <p>
-            A project exploring how governance, risk, and compliance practices
-            can support clinical data protection, security review, and responsible data use.
-          </p>
-          <div class="tags">
-            <span class="tag">GRC</span>
-            <span class="tag">Clinical Data</span>
-            <span class="tag">Security</span>
+          <div class="impact-stat">
+            <span class="impact-stat__num" data-count-target="95" data-prefix="" data-suffix="%">95%</span>
+            <span class="impact-stat__label">Federal Compliance Accuracy</span>
+            <span class="impact-stat__detail">Sustained across multi-site clinical research</span>
           </div>
-          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
+          <div class="impact-stat">
+            <span class="impact-stat__num" data-count-target="30" data-prefix="" data-suffix="%">30%</span>
+            <span class="impact-stat__label">Fewer Audit Discrepancies</span>
+            <span class="impact-stat__detail">Plus 20% reduction in post-launch issues</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-stat__num" data-count-target="10" data-prefix="" data-suffix="+">10+</span>
+            <span class="impact-stat__label">Years Regulated Governance</span>
+            <span class="impact-stat__detail">Multi-site federal clinical research compliance &amp; risk oversight</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-stat__num" data-count-target="12" data-prefix="" data-suffix="">12</span>
+            <span class="impact-stat__label">AI &amp; GRC Frameworks Spanned</span>
+            <span class="impact-stat__detail">Crosswalk workbench inside GRaiC</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="focus">
-      <h2>Focus Areas</h2>
-      <p class="section-intro">
-        My work sits at the intersection of technical systems, governance,
-        security, and practical implementation.
-      </p>
-
-      <div class="focus-grid">
-        <div class="focus-card">
-          <h3>AI Governance</h3>
-          <p>
-            Model oversight, risk documentation, policy mapping, and responsible AI workflows.
+    <!-- Section 2: 01 / Governance & AI Case Studies (4 Verified Joyce-Created Repos ONLY) -->
+    <section id="work" class="section section--tinted" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">01 / Governance &amp; AI Case Studies</p>
+          <h2 id="work-heading">Original AI governance systems, assessments &amp; control engineering.</h2>
+          <p class="section-subhead">
+            Four end-to-end Governance &amp; AI builds authored from scratch — spanning full-stack
+            crosswalk software, high-risk credit AI assessment, AWS GovCloud AI GRC architecture, and
+            citation-grounded compliance automation.
           </p>
         </div>
 
-        <div class="focus-card">
-          <h3>Cybersecurity</h3>
-          <p>
-            Security controls, threat awareness, application security, and cloud security practices.
+        <!-- Lead Flagship Card (CS-01: GRaiC) -->
+        <div id="case-study-lead" data-reveal>
+          <article class="case-lead spotlight-card">
+            <div class="case-lead__main">
+              <div class="case-meta-row">
+                <span class="case-id">CS-01</span>
+                <span class="status-pill">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Live Demo on Walkthrough
+                </span>
+              </div>
+              <h3 class="case-lead__title">GRaiC — AI Governance Workbench</h3>
+              <p class="case-lead__subtitle">Full-Stack Multi-Framework Control Crosswalk &amp; Assessment Platform</p>
+              <p>
+                Full-stack control-crosswalk and AI-governance assessment platform spanning 12 governance
+                frameworks alongside a 1,617-entry MIT AI Risk Repository corpus, paired with a
+                citation-grounded governance chat assistant.
+              </p>
+              <div class="tag-row">
+                <span class="mono-tag">AIUC-1</span>
+                <span class="mono-tag">NIST AI RMF</span>
+                <span class="mono-tag">ISO/IEC 42001</span>
+                <span class="mono-tag">EU AI Act</span>
+                <span class="mono-tag">MITRE ATLAS</span>
+                <span class="mono-tag">OWASP LLM &amp; Agentic</span>
+              </div>
+              <div class="case-lead__actions">
+                <button type="button" class="btn btn--primary" data-open-case="graic">
+                  Inspect Case Study &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="case-spec-panel">
+              <p class="case-spec-panel__heading">System Specification &amp; Proof</p>
+              <div class="metrics-grid">
+                <div class="metric-box">
+                  <span class="metric-box__val">12</span>
+                  <span class="metric-box__label">Frameworks Spanned</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-box__val">1,617 Entries</span>
+                  <span class="metric-box__label">MIT AI Risk Corpus</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-box__val">DOCX · MD · CSV</span>
+                  <span class="metric-box__label">Report Exports</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-box__val">On Request</span>
+                  <span class="metric-box__label">Live Walkthrough</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Flagship Cards (CS-02: Meridian, CS-03: Cloud AI GRC, CS-04: Control Compass) -->
+        <div id="case-studies-grid" class="grid-3" data-reveal>
+          <article class="case-card spotlight-card">
+            <div class="case-meta-row">
+              <span class="case-id">CS-02</span>
+              <span class="status-pill status-pill--warm">Executive Case Study</span>
+            </div>
+            <h3 class="case-card__title">Meridian Financial Services — Automated Loan Underwriting Assessment</h3>
+            <p class="case-card__subtitle">High-Risk AI Credit Decisioning Governance, FRIA &amp; Vendor Risk Review</p>
+            <p class="case-card__summary">
+              End-to-end EU AI Act Annex III, FRIA, ISO/IEC 42001, and NIST AI RMF assessment of a
+              94%-automated third-party credit engine — recommending Conditional Hold pending 7 remediation gates.
+            </p>
+            <div class="case-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-case="meridian">
+                Read Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="case-card spotlight-card">
+            <div class="case-meta-row">
+              <span class="case-id">CS-03</span>
+              <span class="status-pill status-pill--navy">Architecture Case Study</span>
+            </div>
+            <h3 class="case-card__title">Cloud AI GRC Playbook — Governed AI in AWS GovCloud</h3>
+            <p class="case-card__subtitle">5 Frameworks · 40+ Controls · AI Document Triage Capstone</p>
+            <p class="case-card__summary">
+              Translating federal AWS GovCloud and FedRAMP control discipline into commercial SOC 2,
+              ISO 27001, and ISO/IEC 42001 AI governance with release gates, drift monitoring, and audit narratives.
+            </p>
+            <div class="case-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-case="cloud-ai-grc">
+                Read Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="case-card spotlight-card">
+            <div class="case-meta-row">
+              <span class="case-id">CS-04</span>
+              <span class="status-pill status-pill--navy">Engineering Case Study</span>
+            </div>
+            <h3 class="case-card__title">Control Compass — Citation-Grounded AI GRC API</h3>
+            <p class="case-card__subtitle">FastAPI · Qdrant Vector DB · SQLite · Zero-Hallucination Guardrails</p>
+            <p class="case-card__summary">
+              Evidence-grounded AI GRC automation API mapping requirements to controls and generating
+              freshness-checked evidence packs while refusing unsupported claims without exact text citations.
+            </p>
+            <div class="case-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-case="control-compass">
+                Read Case Study
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 02 / Frameworks & Standards Matrix -->
+    <section id="frameworks" class="section" aria-labelledby="frameworks-heading">
+      <div class="container">
+        <div class="section-header section-header--full">
+          <p class="eyebrow">02 / Regulatory &amp; Standards Fluency</p>
+          <h2 id="frameworks-heading">Cross-framework governance applied in practice.</h2>
+          <p class="section-subhead">
+            Twelve AI governance, AI security, cloud, and healthcare standards operationalized across
+            production control crosswalks, risk assessments, and audit-ready evidence programs.
+          </p>
+
+          <div class="filter-bar" role="group" aria-label="Filter frameworks by domain" data-filter-group="frameworks">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All Standards (12)</button>
+            <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">AI Governance &amp; AI Security</button>
+            <button type="button" class="filter-pill" data-filter="grc" aria-pressed="false">Security, Cloud &amp; Clinical GRC</button>
+          </div>
+        </div>
+
+        <p id="frameworks-count" class="filter-count" aria-live="polite">
+          Showing 12 core frameworks applied across live platforms and assessments
+        </p>
+
+        <div id="frameworks-grid" class="frameworks-grid" data-reveal>
+          <article class="framework-tile" data-category="ai">
+            <div class="framework-tile__top">
+              <span class="framework-tile__name">NIST AI RMF 1.0</span>
+              <span class="framework-tile__cat">AI Gov</span>
+            </div>
+            <p class="framework-tile__scope">GOVERN, MAP, MEASURE &amp; MANAGE risk lifecycle controls.</p>
+            <p class="framework-tile__applied">GRaiC · Meridian Assessment</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 03 / Certifications (SANS / GIAC Prominent) & Separate Cyber Community Volunteering -->
+    <section id="credentials" class="section section--tinted" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header section-header--full">
+          <p class="eyebrow">03 / Certifications &amp; Cyber Community</p>
+          <h2 id="credentials-heading">SANS / GIAC, AI safety &amp; security certifications.</h2>
+          <p class="section-subhead">
+            Verified technical credentials anchored in SANS / GIAC cloud and enterprise security,
+            Cloud Security Alliance AI safety, CompTIA, and ISC2.
+          </p>
+
+          <div class="filter-bar" role="group" aria-label="Filter certifications by category" data-filter-group="certifications">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All Certifications (6)</button>
+            <button type="button" class="filter-pill" data-filter="sans" aria-pressed="false">SANS / GIAC</button>
+            <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">AI Governance &amp; Safety</button>
+            <button type="button" class="filter-pill" data-filter="security" aria-pressed="false">Security</button>
+          </div>
+        </div>
+
+        <p id="certs-count" class="filter-count" aria-live="polite">
+          Showing 6 verified &amp; in-progress certifications
+        </p>
+
+        <div id="certifications-grid" class="certs-grid" data-reveal>
+          <article class="cert-card spotlight-card" data-category="sans" data-featured="true">
+            <div class="cert-card__head">
+              <span class="cert-card__code">GIAC GSEC</span>
+              <span class="cert-card__issuer">SANS / GIAC</span>
+            </div>
+            <h3 class="cert-card__title">GIAC Security Essentials Certification</h3>
+            <p class="cert-card__note">Hands-on enterprise defense, network security, cryptography, incident response &amp; risk controls.</p>
+          </article>
+          <article class="cert-card spotlight-card" data-category="sans" data-featured="true">
+            <div class="cert-card__head">
+              <span class="cert-card__code">GIAC GCLD</span>
+              <span class="cert-card__issuer">SANS / GIAC</span>
+            </div>
+            <h3 class="cert-card__title">GIAC Cloud Security Essentials</h3>
+            <p class="cert-card__note">Multi-cloud security architecture, IAM hardening, cloud governance &amp; continuous monitoring.</p>
+          </article>
+          <article class="cert-card spotlight-card" data-category="ai" data-featured="true">
+            <div class="cert-card__head">
+              <span class="cert-card__code">IAPP AIGP</span>
+              <span class="cert-card__issuer">IAPP</span>
+            </div>
+            <h3 class="cert-card__title">AI Governance Professional</h3>
+            <span class="cert-card__status">In Progress</span>
+            <p class="cert-card__note">Comprehensive AI governance lifecycle, EU AI Act, NIST AI RMF, ISO/IEC 42001 &amp; responsible AI risk controls.</p>
+          </article>
+          <article class="cert-card spotlight-card" data-category="ai" data-featured="true">
+            <div class="cert-card__head">
+              <span class="cert-card__code">TAISE</span>
+              <span class="cert-card__issuer">Cloud Security Alliance (CSA)</span>
+            </div>
+            <h3 class="cert-card__title">Trusted AI Safety Expert</h3>
+            <p class="cert-card__note">AI security, safety, lifecycle governance, CSA AICM, NIST AI RMF &amp; MITRE ATLAS.</p>
+          </article>
+          <article class="cert-card spotlight-card" data-category="security" data-featured="false">
+            <div class="cert-card__head">
+              <span class="cert-card__code">Security+</span>
+              <span class="cert-card__issuer">CompTIA</span>
+            </div>
+            <h3 class="cert-card__title">CompTIA Security+</h3>
+            <p class="cert-card__note">Enterprise security operations, threat management, architecture &amp; compliance fundamentals.</p>
+          </article>
+          <article class="cert-card spotlight-card" data-category="security" data-featured="false">
+            <div class="cert-card__head">
+              <span class="cert-card__code">ISC2</span>
+              <span class="cert-card__issuer">ISC2</span>
+            </div>
+            <h3 class="cert-card__title">ISC2 Credential</h3>
+            <p class="cert-card__note">Global cybersecurity governance, risk management, ethics &amp; security operations community.</p>
+          </article>
+        </div>
+
+        <!-- Dedicated Cybersecurity Community Volunteering Block (Clearly Separated, NO Years) -->
+        <div class="volunteering-block" data-reveal>
+          <h3 class="subsection-heading">Cybersecurity Community Volunteering</h3>
+          <div id="volunteering-grid" class="grid-2">
+            <article class="volunteer-card spotlight-card">
+              <h4 class="volunteer-card__org">DEF CON</h4>
+              <span class="volunteer-card__role">Goon &amp; Community Volunteer</span>
+              <p class="volunteer-card__focus">
+                Supporting operations, logistics, and attendee safety across the global hacker and
+                security research community.
+              </p>
+            </article>
+            <article class="volunteer-card spotlight-card">
+              <h4 class="volunteer-card__org">Black Hat</h4>
+              <span class="volunteer-card__role">Speaker Liaison</span>
+              <p class="volunteer-card__focus">
+                Supporting speakers, briefing coordination, session readiness, and on-site community
+                operations for security practitioners.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 04 / Experience & Education -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">04 / Experience &amp; Education</p>
+          <h2 id="experience-heading">Leadership across agentic AI operations &amp; federal clinical compliance.</h2>
+          <p class="section-subhead">
+            Over a decade of verifiable governance outcomes — from directing the 2026 AI GRC Summit
+            and agentic AI cohorts to sustaining 95% compliance across multi-site federal clinical research.
           </p>
         </div>
 
-        <div class="focus-card">
-          <h3>GRC</h3>
-          <p>
-            Governance, risk, compliance, audit readiness, and control based thinking.
+        <div class="timeline-layout" data-reveal>
+          <div>
+            <h3 class="subsection-heading">Career Timeline</h3>
+            <ol id="experience-timeline" class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-item__top">
+                  <span class="timeline-item__period">Aug 2026 – Present</span>
+                  <span class="timeline-item__loc">Washington DC–Baltimore Area</span>
+                </div>
+                <h4 class="timeline-item__role">Head of Learning Experience and Operations</h4>
+                <p class="timeline-item__org">Cyber Pros AI</p>
+                <p class="timeline-item__summary">
+                  Leading operational governance for recurring agentic AI training cohorts and delivery
+                  of the 2026 AI GRC Summit (1,083 registrations, 500+ attendees).
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="edu-panel" aria-label="Education and technical academies">
+            <span class="cap-block__label">Education &amp; Academies</span>
+            <ol id="education-list" class="edu-list">
+              <li class="edu-item">
+                <span class="edu-item__period">2016 – 2020</span>
+                <span class="edu-item__school">University of Maryland Global Campus</span>
+                <span class="edu-item__cred">B.S., Cybersecurity Management and Policy</span>
+              </li>
+              <li class="edu-item">
+                <span class="edu-item__period">2024</span>
+                <span class="edu-item__school">SANS Technology Institute</span>
+                <span class="edu-item__cred">Maryland Workforce Academy</span>
+              </li>
+            </ol>
+
+            <div class="cap-block cap-block--top-rule print-hide">
+              <span class="cap-block__label">Executive Summary PDF</span>
+              <button type="button" id="print-overview-btn" class="btn btn--secondary btn--sm">
+                Print / Save Executive Overview
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: 05 / About & 8 Core Areas of Focus -->
+    <section id="about" class="section section--tinted" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">05 / About &amp; Practice Focus</p>
+          <h2 id="about-heading">Practical AI governance engineered to hold up under scrutiny.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div data-reveal>
+            <p class="about-identity">
+              AI Governance, Risk &amp; Compliance Practitioner | NIST AI RMF, ISO/IEC 42001 &amp; EU AI Act | AI Risk, Controls, Cybersecurity &amp; Compliance
+            </p>
+
+            <div class="about-prose">
+              <p>
+                I focus on practical AI governance and security engineering — identifying AI risks,
+                documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting
+                meaningful human oversight, and preparing governance evidence for leadership review.
+              </p>
+              <p>
+                My work bridges policy rigor with hands-on technical delivery: from full-stack control
+                crosswalk platforms and citation-grounded compliance APIs to high-risk AI assessments
+                and federal-grade cloud GRC architectures. The objective is always the same — making AI
+                and regulated systems <strong>governable, explainable, fair, accountable, monitored,
+                and compliant</strong>.
+              </p>
+            </div>
+
+            <h3 class="subsection-heading">8 Core Areas of Focus</h3>
+            <div id="core-areas-grid" class="core-areas-grid">
+              <article class="core-area-card">
+                <h4 class="core-area-card__title">AI Governance</h4>
+                <p class="core-area-card__focus">Policies, decision ownership, lifecycle documentation &amp; executive review evidence.</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="capabilities-panel" aria-label="Operating Principles and Technical Stack" data-reveal>
+            <div class="cap-block">
+              <span class="cap-block__label">Operating Principles</span>
+              <ol class="principles-list">
+                <li class="principle-item">
+                  <span class="principle-item__num">01</span>
+                  <p class="principle-item__body">
+                    <strong>Controls as Living Systems</strong> — Turning static clauses into structured data models, testable mappings, and repeatable evidence workflows.
+                  </p>
+                </li>
+                <li class="principle-item">
+                  <span class="principle-item__num">02</span>
+                  <p class="principle-item__body">
+                    <strong>Risk-Proportionate Pragmatism</strong> — Calibrating governance depth to real clinical, financial, and agentic risk rather than checkbox bureaucracy.
+                  </p>
+                </li>
+                <li class="principle-item">
+                  <span class="principle-item__num">03</span>
+                  <p class="principle-item__body">
+                    <strong>Bilingual Execution</strong> — Translating fluently between boardroom, legal, and compliance leaders and the engineers shipping production code.
+                  </p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="cap-block">
+              <span class="cap-block__label">AI Governance &amp; Agentic Tooling</span>
+              <div id="tooling-list" class="tooling-list">
+                <article class="tooling-card">
+                  <div class="tooling-card__head">
+                    <h4 class="tooling-card__name">VerifyWise</h4>
+                    <span class="tooling-card__cat">AI Governance &amp; AIMS Platform</span>
+                  </div>
+                  <p class="tooling-card__focus">
+                    AI use-case inventory, risk registers, EU AI Act / ISO 42001 / NIST AI RMF assessments, and audit-ready evidence management.
+                  </p>
+                </article>
+                <article class="tooling-card">
+                  <div class="tooling-card__head">
+                    <h4 class="tooling-card__name">Comet Opik</h4>
+                    <span class="tooling-card__cat">LLM &amp; Agentic Observability</span>
+                  </div>
+                  <p class="tooling-card__focus">
+                    End-to-end trace logging, evaluation pipelines, guardrail validation, and continuous monitoring for LLM and agentic workflows.
+                  </p>
+                </article>
+                <article class="tooling-card">
+                  <div class="tooling-card__head">
+                    <h4 class="tooling-card__name">Dify</h4>
+                    <span class="tooling-card__cat">Agentic Workflow Orchestration</span>
+                  </div>
+                  <p class="tooling-card__focus">
+                    Designing, testing, and governing multi-step LLM and agent pipelines with structured tool boundaries and human-in-the-loop checkpoints.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="cap-block">
+              <span class="cap-block__label">Engineering &amp; Cloud Stack</span>
+              <div class="tag-row">
+                <span class="mono-tag">Python</span>
+                <span class="mono-tag">SQL</span>
+                <span class="mono-tag">TypeScript / JS</span>
+                <span class="mono-tag">FastAPI</span>
+                <span class="mono-tag">React / Vite</span>
+                <span class="mono-tag">PostgreSQL</span>
+                <span class="mono-tag">Qdrant</span>
+                <span class="mono-tag">Docker</span>
+                <span class="mono-tag">AWS GovCloud</span>
+                <span class="mono-tag">Azure / OCI</span>
+                <span class="mono-tag">Splunk / SIEM</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: 06 / Direct Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">06 / Direct Contact</p>
+          <h2 id="contact-heading">Connect on AI Governance, Cybersecurity &amp; GRC roles.</h2>
+          <p class="section-subhead">
+            Reach out directly regarding Senior/Principal AI Governance, Cybersecurity &amp; GRC roles,
+            architecture walkthroughs, or speaking and summit collaborations.
           </p>
         </div>
 
-        <div class="focus-card">
-          <h3>Data Protection</h3>
-          <p>
-            Responsible data use, privacy awareness, clinical data risk, and secure workflows.
-          </p>
+        <div class="contact-shell spotlight-card" data-reveal>
+          <div class="contact-shell__main">
+            <p class="eyebrow">Direct Practitioner Email</p>
+            <h3>Joyce Anita Johnson</h3>
+            <p>
+              Happy to share live architecture walkthroughs of GRaiC, the Meridian high-risk credit
+              assessment, Cloud AI GRC Playbook, or Control Compass with hiring teams and technical leaders.
+            </p>
+            <div class="contact-actions">
+              <a
+                class="email-link-box"
+                href="mailto:joyce@joyceanitajohnson.com?subject=Direct%20Inquiry%20%E2%80%94%20Joyce%20Anita%20Johnson"
+              >
+                <span>joyce@joyceanitajohnson.com</span>
+                <span class="arrow-ext" aria-hidden="true">&#8599;</span>
+              </a>
+              <button
+                type="button"
+                class="btn btn--secondary"
+                data-copy-email="joyce@joyceanitajohnson.com"
+              >
+                Copy Email
+              </button>
+              <button
+                type="button"
+                class="btn btn--ghost print-hide"
+                data-print-trigger
+              >
+                Print Executive Overview
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-shell__side">
+            <span class="cap-block__label">Verified Profiles</span>
+            <div class="profile-links">
+              <a class="profile-link" href="https://www.linkedin.com/in/joyce-a-johnson" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span>
+                <span class="profile-link__handle">/in/joyce-a-johnson &#8599;</span>
+              </a>
+              <a class="profile-link" href="https://github.com/Joieux" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <span class="profile-link__handle">@Joieux &#8599;</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer id="contact">
-    <p>
-      Portfolio maintained by Joyce Johnson. Add your preferred contact link here.
-    </p>
+  <!-- Section 8: Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Joyce Anita Johnson · AI Governance, Risk &amp; Compliance</p>
+      <nav class="site-footer__links" aria-label="Footer navigation">
+        <a href="#work">Case Studies</a>
+        <a href="#frameworks">Frameworks</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="site-footer__links">
+        <a href="https://www.linkedin.com/in/joyce-a-johnson" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Joieux" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="back-to-top" href="#top">Back to top &#8593;</a>
+      </div>
+    </div>
   </footer>
+
+  <!-- Accessible Native <dialog> Case Study Modal -->
+  <dialog id="case-study-dialog" class="case-modal" aria-labelledby="modal-title">
+    <div class="case-modal__header">
+      <div class="case-modal__title-wrap">
+        <div class="case-meta-row">
+          <span id="modal-index" class="case-id">CS-01</span>
+          <span id="modal-status" class="status-pill">Case Study</span>
+        </div>
+        <h2 id="modal-title" class="case-modal__title">Case Study Title</h2>
+        <p id="modal-subtitle" class="case-modal__subtitle"></p>
+      </div>
+      <button type="button" id="modal-close-top" class="case-modal__close" aria-label="Close case study">
+        &times;
+      </button>
+    </div>
+
+    <div id="modal-body" class="case-modal__body">
+      <div class="modal-meta-strip">
+        <div>
+          <span class="modal-meta-item__label">Role</span>
+          <span id="modal-role" class="modal-meta-item__val"></span>
+        </div>
+        <div>
+          <span class="modal-meta-item__label">Repository &amp; Access</span>
+          <span id="modal-visibility" class="modal-meta-item__val"></span>
+        </div>
+      </div>
+
+      <div id="modal-metrics" class="metrics-grid"></div>
+
+      <section class="modal-section" aria-labelledby="modal-problem-heading">
+        <h3 id="modal-problem-heading" class="modal-section__label">01 / Problem &amp; Governance Context</h3>
+        <p id="modal-problem"></p>
+      </section>
+
+      <section class="modal-section" aria-labelledby="modal-approach-heading">
+        <h3 id="modal-approach-heading" class="modal-section__label">02 / Architecture &amp; Approach</h3>
+        <ul id="modal-approach" class="deliverables-list"></ul>
+      </section>
+
+      <section class="modal-section" aria-labelledby="modal-deliverables-heading">
+        <h3 id="modal-deliverables-heading" class="modal-section__label">03 / Controls &amp; Key Deliverables</h3>
+        <ul id="modal-deliverables" class="deliverables-list"></ul>
+      </section>
+
+      <section class="modal-section" aria-labelledby="modal-outcome-heading">
+        <h3 id="modal-outcome-heading" class="modal-section__label">04 / Outcome &amp; Impact</h3>
+        <div id="modal-outcome" class="modal-outcome"></div>
+      </section>
+
+      <section class="modal-section" aria-labelledby="modal-frameworks-heading">
+        <h3 id="modal-frameworks-heading" class="modal-section__label">Frameworks &amp; Standards Applied</h3>
+        <div id="modal-frameworks" class="tag-row"></div>
+      </section>
+    </div>
+
+    <div class="case-modal__footer">
+      <div class="modal-nav-group">
+        <button type="button" id="modal-prev" class="btn btn--ghost btn--sm" aria-label="Previous case study">
+          &larr; Prev
+        </button>
+        <button type="button" id="modal-next" class="btn btn--ghost btn--sm" aria-label="Next case study">
+          Next &rarr;
+        </button>
+      </div>
+      <div class="modal-cta-group">
+        <a
+          id="modal-live-link"
+          class="btn btn--primary btn--sm"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          Launch Live Demo <span class="arrow-ext" aria-hidden="true">&#8599;</span>
+        </a>
+        <a
+          id="modal-walkthrough-link"
+          class="btn btn--secondary btn--sm"
+          href="mailto:joyce@joyceanitajohnson.com?subject=Architecture%20Walkthrough%20Request"
+        >
+          Request Walkthrough &#8599;
+        </a>
+        <button type="button" id="modal-close-bottom" class="btn btn--ghost btn--sm">
+          Close
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Live Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Data & Application Scripts (Relative paths for custom-domain readiness) -->
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
 </body>
 </html>
