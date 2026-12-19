@@ -330,6 +330,25 @@ window.PORTFOLIO_DATA = {
 
   certifications: [
     {
+      id: "aigp",
+      code: "IAPP AIGP",
+      title: "AI Governance Professional (In Progress)",
+      issuer: "IAPP",
+      status: "In Progress",
+      note: "Global AI governance frameworks, regulatory compliance, lifecycle risk management & responsible AI assurance",
+      category: "ai",
+      featured: true
+    },
+    {
+      id: "taise",
+      code: "CSA TAISE",
+      title: "Trusted AI Safety Expert",
+      issuer: "Cloud Security Alliance (CSA)",
+      note: "AI security, safety, lifecycle governance, CSA AICM, NIST AI RMF & MITRE ATLAS",
+      category: "ai",
+      featured: true
+    },
+    {
       id: "gsec",
       code: "GIAC GSEC",
       title: "GIAC Security Essentials Certification",
@@ -345,25 +364,6 @@ window.PORTFOLIO_DATA = {
       issuer: "SANS / GIAC",
       note: "Multi-cloud security architecture, IAM hardening, cloud governance & continuous monitoring",
       category: "sans",
-      featured: true
-    },
-    {
-      id: "aigp",
-      code: "IAPP AIGP",
-      title: "AI Governance Professional (In Progress)",
-      issuer: "IAPP",
-      status: "In Progress",
-      note: "Global AI governance frameworks, regulatory compliance, lifecycle risk management & responsible AI assurance",
-      category: "ai",
-      featured: true
-    },
-    {
-      id: "taise",
-      code: "TAISE",
-      title: "Trusted AI Safety Expert",
-      issuer: "Cloud Security Alliance (CSA)",
-      note: "AI security, safety, lifecycle governance, CSA AICM, NIST AI RMF & MITRE ATLAS",
-      category: "ai",
       featured: true
     },
     {
