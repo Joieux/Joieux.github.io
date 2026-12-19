@@ -291,7 +291,7 @@
       }
       const leadReadBtn = el(
         'button',
-        lead.liveUrl ? 'btn btn--secondary' : 'btn btn--primary',
+        'btn btn--viridian-outline',
         'Inspect Case Study \u2192'
       );
       leadReadBtn.type = 'button';
@@ -357,7 +357,7 @@
         card.appendChild(tags);
 
         const footer = el('div', 'case-card__footer');
-        const readBtn = el('button', 'btn btn--secondary btn--sm', 'Read Case Study');
+        const readBtn = el('button', 'btn btn--viridian-outline btn--sm', 'Inspect Case Study \u2192');
         readBtn.type = 'button';
         readBtn.dataset.openCase = study.id;
         footer.appendChild(readBtn);
