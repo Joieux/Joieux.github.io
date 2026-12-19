@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Joyce Anita Johnson — AI Governance, Risk & Compliance Practitioner
+   Joyce Anita Johnson | AI Governance, Risk & Compliance Practitioner
    Editorial Policy Monograph × Stylized Interactive Risk Intelligence (v3)
    Zero-build layered CSS architecture for GitHub Pages (joieux.github.io)
    ========================================================================== */
@@ -64,7 +64,7 @@
   :root {
     color-scheme: light dark;
 
-    /* Surfaces — Light Mode (Archival Coastal Alabaster) */
+    /* Surfaces: Light Mode (Archival Coastal Alabaster) */
     --bg-canvas: #F6F7F4;
     --bg-surface: #FFFFFF;
     --bg-surface-subtle: #ECEFE9;
@@ -77,7 +77,7 @@
     --text-muted: #51636C;
     --text-on-accent: #FFFFFF;
 
-    /* Signature Accents — Ocean Navy + Forest Viridian + Warm Ochre */
+    /* Signature Accents: Ocean Navy + Forest Viridian + Warm Ochre */
     --accent-primary: #0E3A5D;
     --accent-primary-hover: #092842;
     --accent-viridian: #155142;
@@ -1183,11 +1183,11 @@
   }
 
   .deliverables-list li::before {
-    content: "—";
+    content: "\2022";
     position: absolute;
-    left: 0;
+    left: 0.1rem;
     color: var(--accent-viridian);
-    font-weight: 600;
+    font-weight: 700;
   }
 
   .tag-row {
@@ -1448,7 +1448,7 @@
     gap: 0.75rem;
   }
 
-  /* Frameworks Matrix — 2 Grouped Scannable Cards */
+  /* Frameworks Matrix: 2 Grouped Scannable Cards */
   .frameworks-groups {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

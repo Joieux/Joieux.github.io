@@ -1,5 +1,5 @@
 /**
- * Joyce Anita Johnson — Practitioner Portfolio Controller (v3)
+ * Joyce Anita Johnson | Practitioner Portfolio Controller (v3)
  * Zero-build vanilla JS hydrating all 8 keys of window.PORTFOLIO_DATA (./data.js):
  * caseStudies, frameworks, coreAreas, certifications, volunteering, experience, education, impactStats
  */
@@ -414,7 +414,7 @@
       modalTitle.textContent = study.title || '';
       modalSubtitle.textContent = study.subtitle || '';
       modalRole.textContent = study.role || 'AI Governance & Security Lead';
-      modalVisibility.textContent = study.repoVisibility || 'Private Repository — Architecture Summary';
+      modalVisibility.textContent = study.repoVisibility || 'Private Repository | Architecture Summary';
 
       modalMetrics.textContent = '';
       if (Array.isArray(study.metrics) && study.metrics.length > 0) {
@@ -628,7 +628,7 @@
 
     if (certs) renderCerts('all');
 
-    // Dedicated Cyber Community Volunteering (DEF CON & Black Hat — NO years)
+    // Dedicated Cyber Community Volunteering (DEF CON & Black Hat; NO years)
     const volGrid = document.getElementById('volunteering-grid');
     const volItems = Array.isArray(DATA.volunteering) && DATA.volunteering.length > 0
       ? DATA.volunteering

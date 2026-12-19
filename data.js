@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "graic",
       index: "01",
-      title: "GRaiC — AI Governance Workbench",
+      title: "GRaiC: AI Governance Workbench",
       subtitle: "Multi-Framework Control Crosswalk & AI Governance Assessment Platform",
       status: "Live Demo on Walkthrough",
       role: "Creator & AI Governance Architect",
@@ -40,7 +40,7 @@ window.PORTFOLIO_DATA = {
       repoVisibility: "Private repository · Live demo available on walkthrough",
       sections: {
         problem:
-          "AI governance teams and GRC practitioners spend weeks manually reconciling overlapping requirements across rapidly evolving standards—such as the EU AI Act, NIST AI RMF, ISO/IEC 42001, OWASP, and MITRE ATLAS—while assembling audit-ready assessment packets for leadership review.",
+          "AI governance teams and GRC practitioners spend weeks manually reconciling overlapping requirements across rapidly evolving standards (such as the EU AI Act, NIST AI RMF, ISO/IEC 42001, OWASP, and MITRE ATLAS) while assembling audit-ready assessment packets for leadership review.",
         approach: [
           "Designed a modular governance workbench uniting framework browsing, cross-framework control analysis, assessment tracking, and audit-ready export workflows in one operating environment.",
           "Combined exact control lookup with semantic retrieval so governance guidance remains anchored directly to primary framework clauses and the 1,617-entry MIT AI Risk Repository.",
@@ -48,7 +48,7 @@ window.PORTFOLIO_DATA = {
         ],
         controlsAndDeliverables: [
           "Focused framework browser organizing 12 AI governance and security frameworks by control domain for structured review.",
-          "Crosswalk Matrix comparing control relationships across frameworks—combining curated mappings with semantic alignment—plus one-to-all framework scanning.",
+          "Crosswalk Matrix comparing control relationships across frameworks, combining curated mappings with semantic alignment, plus one-to-all framework scanning.",
           "End-to-end assessment lifecycle module tracking risks, findings, and report snapshots with one-click exports to Markdown, DOCX, and CSV.",
           "Citation-grounded GRaiC Chat delivering plain-English governance guidance with explicit citations to underlying controls and MIT AI Risk Repository entries."
         ],
@@ -59,7 +59,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "meridian",
       index: "02",
-      title: "Meridian Financial Services — Automated Loan Underwriting Assessment",
+      title: "Meridian Financial Services: Automated Loan Underwriting Assessment",
       subtitle: "High-Risk AI Credit Decisioning Governance, FRIA & Vendor Risk Review",
       status: "Executive Case Study",
       role: "AI Governance Lead",
@@ -83,7 +83,7 @@ window.PORTFOLIO_DATA = {
       repoVisibility: "Private portfolio repository · Walkthrough available on request",
       sections: {
         problem:
-          "Meridian Financial Services needed a production deployment decision for CrediSure Credit Decision Engine v2.3—a third-party small-business loan underwriting AI routing 94% of applications to automated approvals or denials and leaving only 6% for human underwriters. Deploying without verified fairness, explainability, and meaningful human oversight created severe regulatory and fundamental-rights exposure.",
+          "Meridian Financial Services needed a production deployment decision for CrediSure Credit Decision Engine v2.3, a third-party small-business loan underwriting AI routing 94% of applications to automated approvals or denials and leaving only 6% for human underwriters. Deploying without verified fairness, explainability, and meaningful human oversight created severe regulatory and fundamental-rights exposure.",
         approach: [
           "Conducted a comprehensive multi-framework governance review in VerifyWise uniting EU AI Act High-Risk credit classification, ISO/IEC 42001 AI Management System requirements, and NIST AI RMF lifecycle functions.",
           "Evaluated 5 ISO/IEC 42001 clauses (4.3, 5.3, 6.1.2, 6.1.3, 9.3) and 3 Annex A controls (A.5.2, A.8, and A.11 third-party AI risk) alongside NIST AI RMF GOVERN 3.3.2, MAP 1.1.1, MEASURE 2.2.1, and MANAGE 1.1.2.",
@@ -91,18 +91,18 @@ window.PORTFOLIO_DATA = {
         ],
         controlsAndDeliverables: [
           "EU AI Act Annex III High-Risk classification (credit access), Fundamental Rights Impact Assessment (FRIA), CE Marking conformity roadmap, and documented obligations for AI literacy (1.1), risk controls documentation (6.4), logging (6.9), and affected-person explanations (18.3).",
-          "6-entry AI Risk Register sourced from IBM AI Risk Database, MIT AI Risk Repository, and custom analysis—flagging Lack of Meaningful Human Oversight as Catastrophic / Almost Certain (residual High) alongside discriminatory lending, proxy bias, weak explainability, accountability gaps, and inaccurate decisions.",
+          "6-entry AI Risk Register sourced from IBM AI Risk Database, MIT AI Risk Repository, and custom analysis, flagging Lack of Meaningful Human Oversight as Catastrophic / Almost Certain (residual High) alongside discriminatory lending, proxy bias, weak explainability, accountability gaps, and inaccurate decisions.",
           "CrediSure AI third-party vendor governance assessment and pre-production disparate approval-rate incident report.",
           "3 enterprise AI policies (AI Governance, AI Risk Management, AI Vendor Risk), a 2-hour training plan for 12 cross-functional stakeholders, 5 audit-ready evidence documents, and an exported VerifyWise portfolio report."
         ],
         outcome:
-          "Recommended Conditional Approval Only—blocking unrestricted production deployment until 7 concrete remediation gates are closed: fairness and disparate-impact testing, validated denial reason codes, human override and applicant appeal workflows, vendor model card review, ongoing monitoring thresholds, and completion of 12-stakeholder training."
+          "Recommended Conditional Approval Only, blocking unrestricted production deployment until 7 concrete remediation gates are closed: fairness and disparate-impact testing, validated denial reason codes, human override and applicant appeal workflows, vendor model card review, ongoing monitoring thresholds, and completion of 12-stakeholder training."
       }
     },
     {
       id: "cloud-ai-grc",
       index: "03",
-      title: "Cloud AI GRC Playbook — Governed AI in AWS GovCloud",
+      title: "Cloud AI GRC Playbook: Governed AI in AWS GovCloud",
       subtitle: "Federal-to-Commercial AI Control Program & Document Triage Capstone",
       status: "Architecture Case Study",
       role: "Cloud AI GRC Architect & Creator",
@@ -129,7 +129,7 @@ window.PORTFOLIO_DATA = {
           "Organizations deploying cloud AI workloads face a sharp translation gap between federal security rigor (AWS GovCloud and FedRAMP) and commercial enterprise governance standards (SOC 2, ISO/IEC 27001, and ISO/IEC 42001). Without a unified control baseline, teams duplicate compliance effort and ship AI systems without consistent release gates.",
         approach: [
           "Built a harmonized 5-framework, 40+ control Cloud AI GRC playbook bridging federal cloud authorization rigor with commercial AI management system requirements.",
-          "Designed an end-to-end governed capstone packet for an AI Document Triage System in AWS GovCloud—tracing governance from initial intake and risk classification through production monitoring.",
+          "Designed an end-to-end governed capstone packet for an AI Document Triage System in AWS GovCloud, tracing governance from initial intake and risk classification through production monitoring.",
           "Structured every control with audit-ready narratives, documented model release gates, and incident response workflows so engineering and GRC teams operate from a single source of truth."
         ],
         controlsAndDeliverables: [
@@ -139,13 +139,13 @@ window.PORTFOLIO_DATA = {
           "Operational drift monitoring procedures, AI incident response runbooks, and audit-ready control narratives."
         ],
         outcome:
-          "Demonstrates how federal-grade cloud security discipline translates directly into scalable commercial AI governance—equipping cloud engineering, security, and audit teams with a repeatable blueprint for regulated AI systems."
+          "Demonstrates how federal-grade cloud security discipline translates directly into scalable commercial AI governance, equipping cloud engineering, security, and audit teams with a repeatable blueprint for regulated AI systems."
       }
     },
     {
       id: "control-compass",
       index: "04",
-      title: "Control Compass — Citation-Grounded AI GRC Engine",
+      title: "Control Compass: Citation-Grounded AI GRC Engine",
       subtitle: "Zero-Hallucination Requirement Mapping & Evidence-Pack Automation",
       status: "Governance Case Study",
       role: "Creator & AI Governance Practitioner",
@@ -168,7 +168,7 @@ window.PORTFOLIO_DATA = {
       repoVisibility: "Private repository · Governance walkthrough available on request",
       sections: {
         problem:
-          "Generic AI tools applied to compliance routinely hallucinate control coverage or fabricate policy references—making them unusable for real audits. GRC teams need automation that speeds up requirement mapping and evidence verification without ever inventing compliance claims.",
+          "Generic AI tools applied to compliance routinely hallucinate control coverage or fabricate policy references, making them unusable for real audits. GRC teams need automation that speeds up requirement mapping and evidence verification without ever inventing compliance claims.",
         approach: [
           "Separated canonical GRC records (controls, evidence artifacts, mappings, exceptions, and review logs) from semantic policy retrieval so every automated recommendation stays traceable to authoritative records.",
           "Applied strict object-type filtering across internal controls and policy documents while keeping sensitive governance corpora self-contained.",
@@ -181,7 +181,7 @@ window.PORTFOLIO_DATA = {
           "Structured audit log tracking control mappings, approved exceptions, freshness status, and review history."
         ],
         outcome:
-          "Demonstrates how citation-grounded AI governance automation eliminates manual GRC toil while preserving audit-grade rigor—guaranteeing that every compliance claim cites verifiable control text and every gap surfaces cleanly for remediation."
+          "Demonstrates how citation-grounded AI governance automation eliminates manual GRC toil while preserving audit-grade rigor, guaranteeing that every compliance claim cites verifiable control text and every gap surfaces cleanly for remediation."
       }
     }
   ],
@@ -411,10 +411,10 @@ window.PORTFOLIO_DATA = {
       period: "Aug 2026 – Present",
       location: "Washington DC–Baltimore Area",
       summary:
-        "Leading operational governance for recurring agentic AI training cohorts and flagship industry events—translating AI regulations into structured accountability and audit-ready evidence tracking.",
+        "Leading operational governance for recurring agentic AI training cohorts and flagship industry events, translating AI regulations into structured accountability and audit-ready evidence tracking.",
       highlights: [
         "Translated NIST AI RMF, ISO/IEC 42001, AIUC-1, and EU AI Act requirements into learner accountability standards, governance operating models, and audit-ready evidence tracking.",
-        "Led planning and delivery of the 2026 AI GRC Summit (Nov 21, 2026)—driving 1,083 registrations and 500+ attendees while recruiting and coordinating speakers and panels.",
+        "Led planning and delivery of the 2026 AI GRC Summit (Nov 21, 2026), driving 1,083 registrations and 500+ attendees while recruiting and coordinating speakers and panels.",
         "Built repeatable cohort operations connecting hands-on agentic AI risk practice directly to enterprise GRC expectations."
       ],
       badges: ["Agentic AI Governance", "1,083+ Summit Regs", "NIST AI RMF", "ISO/IEC 42001", "AIUC-1"]
@@ -436,7 +436,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "federal-clinical-research",
       role: "Senior Associate & Data Analyst",
-      org: "Confidential Company — Federal Clinical Research Programs",
+      org: "Confidential Company (Federal Clinical Research Programs)",
       period: "Aug 2016 – May 2026",
       location: "Bethesda, MD",
       summary:
