@@ -864,6 +864,28 @@
     color: var(--text-primary);
   }
 
+  .hero__meta-tokens {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.45rem;
+    margin-top: 0.1rem;
+  }
+
+  .hero__meta-tokens li {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--text-primary);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.14rem 0.48rem;
+    white-space: nowrap;
+  }
+
   /* Stylized Portrait Card */
   .portrait-stage {
     position: relative;
@@ -1419,9 +1441,9 @@
   .framework-tile__top {
     width: 100%;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 0.45rem;
   }
 
   .framework-tile__name {
