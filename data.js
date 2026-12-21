@@ -383,6 +383,15 @@ window.PORTFOLIO_DATA = {
       note: "Global cybersecurity governance, risk management, ethics & security operations community",
       category: "security",
       featured: false
+    },
+    {
+      id: "csm",
+      code: "CSM",
+      title: "Certified ScrumMaster",
+      issuer: "Scrum Alliance",
+      note: "Agile delivery leadership, cross-functional governance sprint execution, stakeholder alignment & iterative risk remediation",
+      category: "security",
+      featured: false
     }
   ],
 

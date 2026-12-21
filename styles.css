@@ -961,10 +961,9 @@
     white-space: nowrap;
   }
 
-  /* Stylized Portrait Card */
+  /* Stylized Portrait Card (Rock-Solid Flat Editorial Frame) */
   .portrait-stage {
     position: relative;
-    perspective: 1000px;
     align-self: end;
   }
 
@@ -974,24 +973,13 @@
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
     padding: 1.05rem;
-    box-shadow: var(--shadow-card-hover);
-    transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
-    transition: transform 220ms var(--ease-out), box-shadow var(--t-base) ease;
-    will-change: transform;
+    box-shadow: none;
+    transform: none;
+    transition: border-color 160ms ease;
   }
 
   .portrait-card::after {
-    content: "";
-    position: absolute;
-    inset: -1px;
-    border-radius: var(--radius-lg);
-    padding: 2px;
-    background: linear-gradient(135deg, var(--accent-primary), var(--accent-viridian), transparent 65%);
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    pointer-events: none;
-    opacity: 0.65;
+    display: none;
   }
 
   .portrait-frame {
@@ -1007,11 +995,11 @@
     height: 100%;
     object-fit: cover;
     object-position: center 15%;
-    transition: transform 500ms var(--ease-out);
+    transform: none;
   }
 
   .portrait-card:hover .portrait-frame__img {
-    transform: scale(1.025);
+    transform: none;
   }
 
   .portrait-chips {
@@ -2887,6 +2875,149 @@
     color: var(--accent-primary);
     text-decoration: underline;
     text-underline-offset: 4px;
+  }
+
+/* --------------------------------------------------------------------------
+   5b. Clean Editorial Minimalism Refinement (Preserves Brand & Color Schema)
+   Flat zero-shadow surfaces, 1px hairline discipline, optical typography
+   measures, crisp 6px/10px geometry, and generous vertical breathing room.
+   -------------------------------------------------------------------------- */
+  :root,
+  :root[data-theme="dark"] {
+    --shadow-card: none;
+    --shadow-card-hover: none;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 10px;
+    --section-space: clamp(4rem, 7vw, 6rem);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --shadow-card: none;
+      --shadow-card-hover: none;
+    }
+  }
+
+  h1, h2, h3, .section-head__title, .hero__title {
+    text-wrap: balance;
+    letter-spacing: -0.024em;
+  }
+
+  .hero__lead,
+  .section-head__lead,
+  .about-copy p,
+  .case-card__summary,
+  .case-lead__summary {
+    text-wrap: pretty;
+    max-width: 62ch;
+  }
+
+  .site-header {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: none;
+  }
+
+  .section {
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .spotlight-card::before,
+  .spotlight-card::after {
+    display: none;
+  }
+
+  .portrait-card,
+  .impact-stat,
+  .case-lead,
+  .case-card,
+  .cert-card,
+  .volunteer-card,
+  .timeline-item,
+  .edu-panel,
+  .contact-shell,
+  .framework-group-card,
+  .core-area-item,
+  .tooling-card,
+  .section-drawer {
+    box-shadow: none;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+
+  .impact-stat:hover,
+  .case-lead:hover,
+  .case-card:hover,
+  .cert-card:hover,
+  .volunteer-card:hover,
+  .timeline-item:hover,
+  .tooling-card:hover,
+  .framework-group-card:hover,
+  .core-area-item:hover,
+  .section-drawer:hover {
+    transform: none;
+    box-shadow: none;
+    border-color: var(--border-strong);
+  }
+
+  /* Keep brand accents in badges, chips, and eyebrows rather than heavy card stripes */
+  .impact-stat,
+  .impact-stat:nth-child(even),
+  .impact-stat:nth-child(3),
+  .tooling-card,
+  .cert-card,
+  .volunteer-card,
+  .core-area-item,
+  .framework-group-card {
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .case-lead,
+  .case-card,
+  .contact-shell {
+    padding: clamp(1.5rem, 2.8vw, 2rem);
+  }
+
+  .btn,
+  .filter-pill,
+  .portrait-chip {
+    border-radius: 6px;
+    box-shadow: none;
+  }
+
+  .btn:hover,
+  .btn--primary:hover,
+  .btn--viridian:hover,
+  .btn--viridian-outline:hover,
+  .btn--gold:hover,
+  .btn--secondary:hover,
+  .portrait-chip--viridian:hover,
+  .filter-pill:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* Clean hairline index feel for dense stacked items */
+  .timeline-list {
+    gap: 0;
+  }
+
+  .timeline-item {
+    border: none;
+    border-top: 1px solid var(--border-subtle);
+    border-radius: 0;
+    background-color: transparent;
+    padding: 1.35rem 0;
+  }
+
+  .timeline-item:last-child {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .timeline-item:hover {
+    border-color: var(--border-subtle);
   }
 
 /* --------------------------------------------------------------------------
