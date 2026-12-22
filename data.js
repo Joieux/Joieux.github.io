@@ -61,10 +61,10 @@ window.PORTFOLIO_DATA = {
       index: "02",
       title: "Meridian Financial Services: Automated Loan Underwriting Assessment",
       subtitle: "High-Risk AI Credit Decisioning Governance, FRIA & Vendor Risk Review",
-      status: "Executive Case Study",
-      role: "AI Governance Lead",
+      status: "Fictional Case Study",
+      role: "AI Governance Lead (simulated role)",
       summary:
-        "End-to-end high-risk AI governance assessment evaluating a 94%-automated third-party small-business credit decisioning engine across the EU AI Act, NIST AI RMF, and ISO/IEC 42001.",
+        "End-to-end high-risk AI governance assessment for a fictional lender, evaluating a 94%-automated third-party small-business credit decisioning engine across the EU AI Act, NIST AI RMF, and ISO/IEC 42001.",
       metrics: [
         { label: "Automated Decisions", value: "94% (6% Human)" },
         { label: "Governance Artifacts", value: "14 Deliverables" },
@@ -83,10 +83,10 @@ window.PORTFOLIO_DATA = {
       repoVisibility: "Private portfolio repository · Walkthrough available on request",
       sections: {
         problem:
-          "Meridian Financial Services needed a production deployment decision for CrediSure Credit Decision Engine v2.3, a third-party small-business loan underwriting AI routing 94% of applications to automated approvals or denials and leaving only 6% for human underwriters. Deploying without verified fairness, explainability, and meaningful human oversight created severe regulatory and fundamental-rights exposure.",
+          "In this training scenario, Meridian Financial Services, a fictional lender, needed a production deployment decision for CrediSure Credit Decision Engine v2.3, a third-party small-business loan underwriting AI routing 94% of applications to automated approvals or denials and leaving only 6% for human underwriters. Deploying without verified fairness, explainability, and meaningful human oversight created severe regulatory and fundamental-rights exposure.",
         approach: [
           "Conducted a comprehensive multi-framework governance review in VerifyWise uniting EU AI Act High-Risk credit classification, ISO/IEC 42001 AI Management System requirements, and NIST AI RMF lifecycle functions.",
-          "Evaluated 5 ISO/IEC 42001 clauses (4.3, 5.3, 6.1.2, 6.1.3, 9.3) and 3 Annex A controls (A.5.2, A.8, and A.11 third-party AI risk) alongside NIST AI RMF GOVERN 3.3.2, MAP 1.1.1, MEASURE 2.2.1, and MANAGE 1.1.2.",
+          "Evaluated 5 ISO/IEC 42001 clauses (4.3, 5.3, 6.1.2, 6.1.3, 9.3) and 3 Annex A control areas (A.2 AI policies, A.6 AI system life cycle, and A.10 third-party relationships) alongside NIST AI RMF GOVERN 3.3.2, MAP 1.1.1, MEASURE 2.2.1, and MANAGE 1.1.2.",
           "Documented a serious pre-production disparate approval-rate incident, pausing automated decisioning pending formal fairness and adverse-impact testing, and executed a dedicated CrediSure AI third-party vendor governance review."
         ],
         controlsAndDeliverables: [
@@ -96,66 +96,23 @@ window.PORTFOLIO_DATA = {
           "3 enterprise AI policies (AI Governance, AI Risk Management, AI Vendor Risk), a 2-hour training plan for 12 cross-functional stakeholders, 5 audit-ready evidence documents, and an exported VerifyWise portfolio report."
         ],
         outcome:
-          "Recommended Conditional Approval Only, blocking unrestricted production deployment until 7 concrete remediation gates are closed: fairness and disparate-impact testing, validated denial reason codes, human override and applicant appeal workflows, vendor model card review, ongoing monitoring thresholds, and completion of 12-stakeholder training."
-      }
-    },
-    {
-      id: "cloud-ai-grc",
-      index: "03",
-      title: "Cloud AI GRC Playbook: Governed AI in AWS GovCloud",
-      subtitle: "Federal-to-Commercial AI Control Program & Document Triage Capstone",
-      status: "Architecture Case Study",
-      role: "Cloud AI GRC Architect & Creator",
-      summary:
-        "Practical Cloud AI GRC portfolio spanning 5 frameworks and 40+ controls that translates federal AWS GovCloud and FedRAMP discipline into commercial SOC 2, ISO/IEC 27001, and ISO/IEC 42001 governance.",
-      metrics: [
-        { label: "Frameworks Harmonized", value: "5" },
-        { label: "Mapped Controls", value: "40+ Controls" },
-        { label: "Capstone Cloud", value: "AWS GovCloud" },
-        { label: "Lifecycle Scope", value: "Intake to Drift" }
-      ],
-      frameworks: [
-        "FedRAMP / AWS GovCloud",
-        "ISO/IEC 42001",
-        "SOC 2 Type II",
-        "ISO/IEC 27001",
-        "NIST AI RMF"
-      ],
-      liveUrl: null,
-      liveLabel: null,
-      repoVisibility: "Private repository · Walkthrough available on request",
-      sections: {
-        problem:
-          "Organizations deploying cloud AI workloads face a sharp translation gap between federal security rigor (AWS GovCloud and FedRAMP) and commercial enterprise governance standards (SOC 2, ISO/IEC 27001, and ISO/IEC 42001). Without a unified control baseline, teams duplicate compliance effort and ship AI systems without consistent release gates.",
-        approach: [
-          "Built a harmonized 5-framework, 40+ control Cloud AI GRC playbook bridging federal cloud authorization rigor with commercial AI management system requirements.",
-          "Designed an end-to-end governed capstone packet for an AI Document Triage System in AWS GovCloud, tracing governance from initial intake and risk classification through production monitoring.",
-          "Structured every control with audit-ready narratives, documented model release gates, and incident response workflows so engineering and GRC teams operate from a single source of truth."
-        ],
-        controlsAndDeliverables: [
-          "Cross-framework control matrix harmonizing 40+ controls across AWS GovCloud / FedRAMP, SOC 2, ISO/IEC 27001, and ISO/IEC 42001.",
-          "End-to-end AI Document Triage System governance packet covering system intake, use-case inventory, and risk classification.",
-          "Documented model release gates defining clear pre-production approval criteria before deploying or updating triage models.",
-          "Operational drift monitoring procedures, AI incident response runbooks, and audit-ready control narratives."
-        ],
-        outcome:
-          "Demonstrates how federal-grade cloud security discipline translates directly into scalable commercial AI governance, equipping cloud engineering, security, and audit teams with a repeatable blueprint for regulated AI systems."
+          "Recommended a Conditional Hold, blocking production deployment until 7 concrete remediation gates are closed: fairness and disparate-impact testing, validated denial reason codes, human override and applicant appeal workflows, vendor model card review, ongoing monitoring thresholds, and completion of 12-stakeholder training."
       }
     },
     {
       id: "control-compass",
-      index: "04",
+      index: "03",
       title: "Control Compass: Citation-Grounded AI GRC Engine",
-      subtitle: "Zero-Hallucination Requirement Mapping & Evidence-Pack Automation",
+      subtitle: "Cited Requirement Mapping & Evidence-Pack Automation",
       status: "Governance Case Study",
       role: "Creator & AI Governance Practitioner",
       summary:
-        "Evidence-grounded AI GRC automation workflow that maps regulatory requirements to internal controls and compiles freshness-checked evidence packs under strict zero-hallucination citation enforcement.",
+        "Evidence-grounded AI GRC automation workflow that maps regulatory requirements to internal controls and compiles freshness-checked evidence packs, with source citations attached to each proposed mapping for human review.",
       metrics: [
-        { label: "Grounding Rule", value: "Zero-Hallucination" },
+        { label: "Grounding Rule", value: "Source Citations" },
         { label: "Audit Record", value: "Canonical Control Store" },
         { label: "Retrieval Scope", value: "Controls & Policies" },
-        { label: "Gap Enforcement", value: "Insufficient Support" }
+        { label: "Gap Handling", value: "Flags Missing Evidence" }
       ],
       frameworks: [
         "AI Assurance",
@@ -172,7 +129,7 @@ window.PORTFOLIO_DATA = {
         approach: [
           "Separated canonical GRC records (controls, evidence artifacts, mappings, exceptions, and review logs) from semantic policy retrieval so every automated recommendation stays traceable to authoritative records.",
           "Applied strict object-type filtering across internal controls and policy documents while keeping sensitive governance corpora self-contained.",
-          "Enforced a hard zero-hallucination guardrail: the engine refuses to assert control coverage without exact citations to retrieved policy or control text, returning 'insufficient support' alongside specific evidence-collection steps whenever gaps exist."
+          "Attached source citations and a similarity score to every proposed mapping and kept each one as a draft, so a reviewer can check the cited control and policy text before accepting it."
         ],
         controlsAndDeliverables: [
           "Scoped policy and control search surfacing exact clause language across internal governance documentation.",
@@ -181,7 +138,7 @@ window.PORTFOLIO_DATA = {
           "Structured audit log tracking control mappings, approved exceptions, freshness status, and review history."
         ],
         outcome:
-          "Demonstrates how citation-grounded AI governance automation eliminates manual GRC toil while preserving audit-grade rigor, guaranteeing that every compliance claim cites verifiable control text and every gap surfaces cleanly for remediation."
+          "Demonstrates how citation-grounded AI governance automation can reduce manual GRC toil while keeping a person accountable for the result: proposed mappings cite their source text, and missing or stale evidence is flagged for follow-up. Demonstrated on a fictional sample corpus."
       }
     }
   ],
@@ -201,7 +158,7 @@ window.PORTFOLIO_DATA = {
       category: "ai",
       categoryLabel: "AI Governance",
       scope: "AI Management System (AIMS) clauses, risk treatment & Annex A third-party AI controls",
-      appliedIn: "GRaiC · Meridian · Cloud AI GRC"
+      appliedIn: "GRaiC · Meridian Credit Assessment"
     },
     {
       id: "eu-ai-act",
@@ -249,7 +206,7 @@ window.PORTFOLIO_DATA = {
       category: "grc",
       categoryLabel: "Security & GRC",
       scope: "Moderate baseline security & privacy control families and objective test procedures",
-      appliedIn: "Cloud AI GRC · Federal Compliance"
+      appliedIn: "Federal Compliance · Control Mapping"
     },
     {
       id: "soc2",
@@ -257,7 +214,7 @@ window.PORTFOLIO_DATA = {
       category: "grc",
       categoryLabel: "Security & GRC",
       scope: "Trust Services Criteria, operating effectiveness & continuous evidence collection",
-      appliedIn: "Cloud AI GRC Playbook"
+      appliedIn: "Enterprise Assurance"
     },
     {
       id: "hitrust",
@@ -268,20 +225,12 @@ window.PORTFOLIO_DATA = {
       appliedIn: "Regulated Clinical Data Compliance"
     },
     {
-      id: "fedramp",
-      name: "FedRAMP / GovCloud",
-      category: "grc",
-      categoryLabel: "Security & GRC",
-      scope: "Federal cloud control rigor, model release gates, drift monitoring & audit narratives",
-      appliedIn: "Cloud AI GRC Playbook"
-    },
-    {
       id: "iso-27001",
       name: "ISO/IEC 27001",
       category: "grc",
       categoryLabel: "Security & GRC",
       scope: "Information Security Management System (ISMS) governance & cross-mapped controls",
-      appliedIn: "Cloud AI GRC Playbook"
+      appliedIn: "Enterprise Assurance"
     }
   ],
 
@@ -337,7 +286,8 @@ window.PORTFOLIO_DATA = {
       status: "In Progress",
       note: "Global AI governance frameworks, regulatory compliance, lifecycle risk management & responsible AI assurance",
       category: "ai",
-      featured: true
+      featured: true,
+      badgeMonogram: "AIGP"
     },
     {
       id: "taise",
@@ -346,7 +296,20 @@ window.PORTFOLIO_DATA = {
       issuer: "Cloud Security Alliance (CSA)",
       note: "AI security, safety, lifecycle governance, CSA AICM, NIST AI RMF & MITRE ATLAS",
       category: "ai",
-      featured: true
+      featured: true,
+      badgeImage: "./assets/badges/csa-taise.png",
+      verifyUrl: "https://www.credly.com/badges/3e574636-1b51-49cc-a5dd-44d0e8c7ee9c/public_url"
+    },
+    {
+      id: "onetrust",
+      code: "OneTrust Privacy",
+      title: "OneTrust Certified Privacy Professional",
+      issuer: "OneTrust",
+      note: "Enterprise data privacy operations, consent and data-subject governance, vendor risk & regulatory compliance workflows",
+      category: "ai",
+      featured: true,
+      badgeImage: "./assets/badges/onetrust-privacy.png",
+      verifyUrl: "https://www.credly.com/badges/6f4642fc-d74e-4442-8c6e-71196bb5c8ff/public_url"
     },
     {
       id: "gsec",
@@ -355,7 +318,9 @@ window.PORTFOLIO_DATA = {
       issuer: "SANS / GIAC",
       note: "Hands-on enterprise defense, network security, cryptography, incident response & risk controls",
       category: "sans",
-      featured: true
+      featured: true,
+      badgeImage: "./assets/badges/giac-gsec.png",
+      verifyUrl: "https://www.credly.com/badges/07bbed27-b125-4790-bfed-f0f2992d4965/public_url"
     },
     {
       id: "gcld",
@@ -364,7 +329,20 @@ window.PORTFOLIO_DATA = {
       issuer: "SANS / GIAC",
       note: "Multi-cloud security architecture, IAM hardening, cloud governance & continuous monitoring",
       category: "sans",
-      featured: true
+      featured: true,
+      badgeImage: "./assets/badges/giac-gcld.png",
+      verifyUrl: "https://www.credly.com/badges/2b22d435-0e0b-423a-af80-662874a974a8/public_url"
+    },
+    {
+      id: "gfact",
+      code: "GIAC GFACT",
+      title: "GIAC Foundational Cybersecurity Technologies",
+      issuer: "SANS / GIAC",
+      note: "Core systems, networking, Linux, cloud fundamentals, security architecture & practical threat analysis",
+      category: "sans",
+      featured: true,
+      badgeImage: "./assets/badges/giac-gfact.png",
+      verifyUrl: "https://www.credly.com/badges/2e881589-b1b4-4dd9-9ee5-fa9c09209825/public_url"
     },
     {
       id: "secplus",
@@ -373,16 +351,31 @@ window.PORTFOLIO_DATA = {
       issuer: "CompTIA",
       note: "Enterprise security operations, threat management, architecture & compliance fundamentals",
       category: "security",
-      featured: false
+      featured: false,
+      badgeImage: "./assets/badges/comptia-secplus.png",
+      verifyUrl: "https://www.credly.com/badges/bd6ebbea-7f13-45ae-aabd-bab700df1f0a/public_url"
     },
     {
       id: "isc2",
-      code: "ISC2",
-      title: "ISC2 Credential",
+      code: "ISC2 CC",
+      title: "Certified in Cybersecurity (CC)",
       issuer: "ISC2",
-      note: "Global cybersecurity governance, risk management, ethics & security operations community",
+      note: "Foundational cybersecurity governance, risk principles, access controls, network defense & security operations",
       category: "security",
-      featured: false
+      featured: false,
+      badgeImage: "./assets/badges/isc2-cc.png",
+      verifyUrl: "https://www.credly.com/badges/834cf320-c5ca-4b3c-874e-97536b1f4a4c/public_url"
+    },
+    {
+      id: "xm-cyber",
+      code: "XM Cyber",
+      title: "XM Cyber Exposure Management Expert",
+      issuer: "XM Cyber",
+      note: "Continuous exposure management, attack-path prioritization, hybrid cloud risk reduction & control validation",
+      category: "security",
+      featured: false,
+      badgeImage: "./assets/badges/xm-cyber.png",
+      verifyUrl: "https://www.credly.com/badges/3fe30451-2f63-4b73-9a31-1a037d5374dc/public_url"
     },
     {
       id: "csm",
@@ -391,7 +384,8 @@ window.PORTFOLIO_DATA = {
       issuer: "Scrum Alliance",
       note: "Agile delivery leadership, cross-functional governance sprint execution, stakeholder alignment & iterative risk remediation",
       category: "security",
-      featured: false
+      featured: false,
+      badgeMonogram: "CSM"
     }
   ],
 
@@ -431,8 +425,8 @@ window.PORTFOLIO_DATA = {
     {
       id: "intel-collection",
       role: "Data Analyst – Intelligence Collection",
-      org: "Private Company",
-      period: "May 2024 – Aug 2026",
+      org: "DarkOwl",
+      period: "May 2024 – Aug 2026 · Concurrent",
       location: "Washington DC–Baltimore Area",
       summary:
         "Kept high-volume intelligence collection datasets continuously audit-ready using Python, SQL, and AI-assisted quality tooling.",
@@ -445,7 +439,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "federal-clinical-research",
       role: "Senior Associate & Data Analyst",
-      org: "Confidential Company (Federal Clinical Research Programs)",
+      org: "Guidehouse (HHS)",
       period: "Aug 2016 – May 2026",
       location: "Bethesda, MD",
       summary:
@@ -460,7 +454,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "project-data-manager",
       role: "Project Data Manager",
-      org: "Company Confidential",
+      org: "Harris Corporation (DoD)",
       period: "Apr 2012 – Aug 2016",
       location: "Washington DC–Baltimore Area",
       summary:

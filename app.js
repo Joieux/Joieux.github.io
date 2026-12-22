@@ -567,17 +567,40 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 7. Certifications (SANS / GIAC Prominent) & Separate Volunteering
+  // 7. Certifications (Chip-to-Expand Panel) & Separate Volunteering
   // ---------------------------------------------------------------------------
   function initCertificationsAndVolunteering() {
+    const panel = document.getElementById('certifications-panel');
     const grid = document.getElementById('certifications-grid');
     const countEl = document.getElementById('certs-count');
+    const collapseBtn = document.getElementById('certs-collapse-btn');
     const filterGroup = document.querySelector('[data-filter-group="certifications"]');
+    const pills = filterGroup ? Array.from(filterGroup.querySelectorAll('.filter-pill')) : [];
     const certs = Array.isArray(DATA.certifications) && DATA.certifications.length > 0
       ? DATA.certifications
       : null;
 
-    function renderCerts(category) {
+    let activeCategory = null;
+
+    function syncPillStates(selected) {
+      pills.forEach((p) => {
+        const isSelected = Boolean(selected) && (p.dataset.filter || 'all') === selected;
+        p.setAttribute('aria-pressed', String(isSelected));
+        p.setAttribute('aria-expanded', String(isSelected));
+      });
+    }
+
+    function collapseCerts() {
+      activeCategory = null;
+      syncPillStates(null);
+      if (panel) panel.hidden = true;
+      if (collapseBtn) collapseBtn.hidden = true;
+      if (countEl) {
+        countEl.textContent = 'Select a category or credential above to expand badges & verification links';
+      }
+    }
+
+    function renderCerts(category, openPanel) {
       if (!grid || !certs) return;
       const filtered = category === 'all'
         ? certs
@@ -594,38 +617,99 @@
         head.appendChild(el('span', 'cert-card__issuer', c.issuer));
         card.appendChild(head);
 
-        card.appendChild(el('h3', 'cert-card__title', c.title));
-        if (c.status) {
-          card.appendChild(el('span', 'cert-card__status', c.status));
+        const identity = el('div', 'cert-card__identity');
+        if (c.badgeImage) {
+          const thumbWrap = el('span', 'cert-card__badge-wrap');
+          const img = document.createElement('img');
+          img.className = 'cert-card__badge-img';
+          img.src = c.badgeImage;
+          img.alt = c.title + ' official badge';
+          img.width = 52;
+          img.height = 52;
+          img.loading = 'lazy';
+          thumbWrap.appendChild(img);
+          identity.appendChild(thumbWrap);
+        } else if (c.badgeMonogram) {
+          identity.appendChild(el('span', 'cert-card__badge-monogram', c.badgeMonogram));
         }
+
+        const titleWrap = el('div', 'cert-card__title-wrap');
+        titleWrap.appendChild(el('h3', 'cert-card__title', c.title));
+        if (c.status) {
+          titleWrap.appendChild(el('span', 'cert-card__status', c.status));
+        }
+        identity.appendChild(titleWrap);
+        card.appendChild(identity);
         if (c.note) card.appendChild(el('p', 'cert-card__note', c.note));
+        if (c.verifyUrl) {
+          const link = el('a', 'cert-card__verify', 'Verify on Credly \u2197');
+          link.href = c.verifyUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          card.appendChild(link);
+        }
         grid.appendChild(card);
       });
 
-      if (countEl) {
-        const suffix = category === 'all'
-          ? 'verified & in-progress certifications'
-          : category === 'sans'
-            ? 'SANS / GIAC certifications'
-            : category === 'ai'
-              ? 'AI governance & safety certifications'
-              : 'security certifications';
-        countEl.textContent = 'Showing ' + filtered.length + ' ' + suffix;
+      if (openPanel) {
+        activeCategory = category;
+        syncPillStates(category);
+        if (panel) panel.hidden = false;
+        if (collapseBtn) collapseBtn.hidden = false;
+        if (countEl) {
+          const suffix = category === 'all'
+            ? 'verified & in-progress certifications'
+            : category === 'sans'
+              ? 'SANS / GIAC certifications'
+              : category === 'ai'
+                ? 'AI governance & privacy certifications'
+                : 'security & delivery certifications';
+          countEl.textContent = 'Showing ' + filtered.length + ' ' + suffix;
+        }
       }
     }
 
-    if (filterGroup) {
-      const pills = Array.from(filterGroup.querySelectorAll('.filter-pill'));
-      pills.forEach((pill) => {
-        pill.addEventListener('click', () => {
-          const filter = pill.dataset.filter || 'all';
-          pills.forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
-          renderCerts(filter);
-        });
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const filter = pill.dataset.filter || 'all';
+        if (activeCategory === filter) {
+          collapseCerts();
+        } else {
+          renderCerts(filter, true);
+        }
       });
+    });
+
+    document.querySelectorAll('[data-cert-category]').forEach((badgeBtn) => {
+      badgeBtn.addEventListener('click', () => {
+        const cat = badgeBtn.dataset.certCategory || 'all';
+        renderCerts(cat, true);
+      });
+    });
+
+    if (collapseBtn) {
+      collapseBtn.addEventListener('click', () => collapseCerts());
     }
 
-    if (certs) renderCerts('all');
+    // Pre-populate cards for print & instant expand, starting cleanly collapsed
+    if (certs) renderCerts('all', false);
+    collapseCerts();
+
+    // Ensure printing expands all 7 credentials cleanly and restores state afterward
+    let certWasCollapsed = false;
+    let certPrevCategory = null;
+    window.addEventListener('beforeprint', () => {
+      certWasCollapsed = activeCategory === null;
+      certPrevCategory = activeCategory;
+      if (certs) renderCerts('all', true);
+    });
+    window.addEventListener('afterprint', () => {
+      if (certWasCollapsed) {
+        collapseCerts();
+      } else if (certPrevCategory && certPrevCategory !== 'all') {
+        renderCerts(certPrevCategory, true);
+      }
+    });
 
     // Dedicated Cyber Community Volunteering (DEF CON & Black Hat; NO years)
     const volGrid = document.getElementById('volunteering-grid');
