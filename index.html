@@ -134,9 +134,12 @@
       gap: 0.35rem;
       padding: 0.72rem 1.25rem;
       border-radius: 8px;
+      font-family: inherit;
       font-size: 0.92rem;
       font-weight: 600;
       text-decoration: none;
+      cursor: pointer;
+      border: none;
       transition: transform 150ms ease, opacity 150ms ease, border-color 150ms ease;
     }
 
@@ -196,26 +199,49 @@
         are shared privately with recruiters and hiring teams. Reach out directly to request access.
       </p>
       <div class="actions">
-        <a
+        <button
+          type="button"
           class="btn btn-primary"
-          href="mailto:joyce@joyceanitajohnson.com?subject=Portfolio%20Access%20Request"
+          id="copy-email-btn"
+          data-email="joyce@joyceanitajohnson.com"
         >
-          Request Access <span aria-hidden="true">&nearr;</span>
-        </a>
+          Copy Email
+        </button>
         <a
           class="btn btn-secondary"
           href="https://www.linkedin.com/in/joyce-a-johnson/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          LinkedIn <span aria-hidden="true">&nearr;</span>
+          Message on LinkedIn <span aria-hidden="true">&nearr;</span>
         </a>
       </div>
       <div class="footer">
         <span>Joyce Anita Johnson</span>
-        <a href="mailto:joyce@joyceanitajohnson.com">joyce@joyceanitajohnson.com</a>
+        <a href="mailto:joyce@joyceanitajohnson.com?subject=Portfolio%20Access%20Request">joyce@joyceanitajohnson.com</a>
       </div>
     </div>
   </main>
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-email-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var email = btn.getAttribute('data-email');
+        var done = function () {
+          var prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = prev; }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(function () {
+            window.prompt('Copy email address:', email);
+          });
+        } else {
+          window.prompt('Copy email address:', email);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
