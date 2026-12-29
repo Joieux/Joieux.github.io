@@ -112,6 +112,7 @@
     h1 em {
       font-style: italic;
       color: var(--viridian);
+      white-space: nowrap;
     }
 
     p.lead {
@@ -131,6 +132,7 @@
     .btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 0.35rem;
       padding: 0.72rem 1.25rem;
       border-radius: 8px;
@@ -139,8 +141,12 @@
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
-      border: none;
+      border: 1px solid transparent;
       transition: transform 150ms ease, opacity 150ms ease, border-color 150ms ease;
+    }
+
+    #copy-email-btn {
+      min-width: 128px;
     }
 
     .btn:hover,
@@ -185,6 +191,12 @@
     .footer a:hover {
       color: var(--navy);
       text-decoration: underline;
+    }
+
+    @media (max-width: 520px) {
+      .actions .btn {
+        width: 100%;
+      }
     }
   </style>
 </head>
