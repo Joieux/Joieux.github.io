@@ -16,7 +16,7 @@ window.PORTFOLIO_DATA = {
         "Multi-framework control-crosswalk and AI-governance assessment platform spanning 12 governance frameworks alongside a 1,617-entry MIT AI Risk Repository corpus, paired with a citation-grounded governance assistant.",
       metrics: [
         { label: "Frameworks Spanned", value: "12" },
-        { label: "MIT AI Risk Corpus", value: "1,617 Entries" },
+        { label: "Grounding Standard", value: "100% Clause-Cited" },
         { label: "Report Exports", value: "DOCX · MD · CSV" },
         { label: "Demo Access", value: "Live Walkthrough" }
       ],
